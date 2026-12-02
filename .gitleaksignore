@@ -1,0 +1,2 @@
+# Reviewed false positives (field names / empty example values), 2026-12-02
+.env.example:generic-api-key:18

@@ -1,0 +1,133 @@
+{
+ "articles": 657,
+ "questions": 16,
+ "embedding_seconds": 6.9,
+ "summary": {
+  "fts": {
+   "recall@12": 0.577,
+   "precision@12": 0.641
+  },
+  "emb": {
+   "recall@12": 0.669,
+   "precision@12": 0.464
+  },
+  "hybrid": {
+   "recall@12": 0.716,
+   "precision@12": 0.51
+  }
+ },
+ "per_question": [
+  {
+   "q": "Which countries are buying Apache helicopters?",
+   "relevant": 3,
+   "fts": 1.0,
+   "emb": 1.0,
+   "hybrid": 1.0
+  },
+  {
+   "q": "Underwater drones and uncrewed submarines",
+   "relevant": 1,
+   "fts": 1.0,
+   "emb": 1.0,
+   "hybrid": 1.0
+  },
+  {
+   "q": "Counter-drone systems and air defence against drones",
+   "relevant": 20,
+   "fts": 1.0,
+   "emb": 0.58,
+   "hybrid": 0.83
+  },
+  {
+   "q": "Hypersonic weapons development",
+   "relevant": 2,
+   "fts": 1.0,
+   "emb": 1.0,
+   "hybrid": 1.0
+  },
+  {
+   "q": "Artificial intelligence in military command and control",
+   "relevant": 25,
+   "fts": 1.0,
+   "emb": 0.75,
+   "hybrid": 0.92
+  },
+  {
+   "q": "Submarine construction and shipyards",
+   "relevant": 33,
+   "fts": 0.83,
+   "emb": 0.92,
+   "hybrid": 0.92
+  },
+  {
+   "q": "Military satellites and space launch",
+   "relevant": 55,
+   "fts": 1.0,
+   "emb": 0.92,
+   "hybrid": 1.0
+  },
+  {
+   "q": "Ammunition and artillery shell production",
+   "relevant": 2,
+   "fts": 0.0,
+   "emb": 0.5,
+   "hybrid": 0.5
+  },
+  {
+   "q": "Fighter jet procurement",
+   "relevant": 21,
+   "fts": 0.33,
+   "emb": 0.58,
+   "hybrid": 0.75
+  },
+  {
+   "q": "Defence budgets and spending increases",
+   "relevant": 18,
+   "fts": 0.33,
+   "emb": 0.5,
+   "hybrid": 0.5
+  },
+  {
+   "q": "Naval exercises and drills",
+   "relevant": 26,
+   "fts": 0.67,
+   "emb": 0.25,
+   "hybrid": 0.58
+  },
+  {
+   "q": "Electronic warfare and jamming",
+   "relevant": 5,
+   "fts": 0.0,
+   "emb": 0.4,
+   "hybrid": 0.4
+  },
+  {
+   "q": "Helicopter purchases",
+   "relevant": 16,
+   "fts": 0.0,
+   "emb": 0.67,
+   "hybrid": 0.42
+  },
+  {
+   "q": "Cybersecurity threats to defense networks",
+   "relevant": 17,
+   "fts": 0.5,
+   "emb": 0.42,
+   "hybrid": 0.33
+  },
+  {
+   "q": "Laser and directed energy weapons",
+   "relevant": 10,
+   "fts": 0.4,
+   "emb": 0.8,
+   "hybrid": 0.8
+  },
+  {
+   "q": "Arms exports and foreign military sales",
+   "relevant": 12,
+   "fts": 0.17,
+   "emb": 0.42,
+   "hybrid": 0.5
+  }
+ ]
+}

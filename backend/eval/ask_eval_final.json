@@ -1,0 +1,401 @@
+{
+ "about": "FINAL UNTOUCHED SET 5 (2026-11-13). Written after the checker was tuned on sets 1-4 (set 4 reclassified as development after its first run, 19/28 false claims rejected, 16/17 true accepted). New questions and records. Run ONCE; the checker is not tuned against it. False positives (false claim accepted) and false negatives (true claim rejected) are reported separately. Small sample.",
+ "claims": [
+  {
+   "id": "g01",
+   "category": "supported",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "C1264"
+   ],
+   "supported": true,
+   "claim": "Huntington Ingalls Industries received a $120,592,736 contract from the U.S. Navy for FF(X) frigate lead yard support.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "g02",
+   "category": "agency",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "C1264"
+   ],
+   "supported": false,
+   "claim": "Huntington Ingalls Industries received a $120,592,736 contract from the U.S. Army for FF(X) frigate lead yard support."
+  },
+  {
+   "id": "g03",
+   "category": "value",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "C1264"
+   ],
+   "supported": false,
+   "claim": "Huntington Ingalls Industries received a $120,952,736 contract from the U.S. Navy for FF(X) frigate lead yard support."
+  },
+  {
+   "id": "g04",
+   "category": "date",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "C1264"
+   ],
+   "supported": false,
+   "claim": "Huntington Ingalls Industries received a $120,592,736 contract from the U.S. Navy on April 28, 2025."
+  },
+  {
+   "id": "g05",
+   "category": "program",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "C1264"
+   ],
+   "supported": false,
+   "claim": "Huntington Ingalls Industries received a $120,592,736 contract from the U.S. Navy for DDG(X) destroyer lead yard support."
+  },
+  {
+   "id": "g06",
+   "category": "supported",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "A214"
+   ],
+   "supported": true,
+   "claim": "The first Flight II San Antonio-class amphibious transport dock, the future USS Harrisburg (LPD-30), completed builder's sea trials.",
+   "basis": "reported"
+  },
+  {
+   "id": "g07",
+   "category": "status",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "A214"
+   ],
+   "supported": false,
+   "claim": "USS Harrisburg (LPD-30) has been delivered to the Navy."
+  },
+  {
+   "id": "g08",
+   "category": "date",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "A214"
+   ],
+   "supported": false,
+   "claim": "Ingalls Shipbuilding launched Harrisburg in October 2026."
+  },
+  {
+   "id": "g09",
+   "category": "supported",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "A166"
+   ],
+   "supported": true,
+   "claim": "HII and France's Thales announced the successful demonstration of an end-to-end autonomous mine countermeasure capability.",
+   "basis": "reported"
+  },
+  {
+   "id": "g10",
+   "category": "cooccurrence",
+   "question": "What contracts has Huntington Ingalls received?",
+   "cites": [
+    "A166"
+   ],
+   "supported": false,
+   "claim": "HII acquired Thales' Expeditionary Pathmaster mine countermeasure business."
+  },
+  {
+   "id": "g11",
+   "category": "supported",
+   "question": "What contracts has General Electric received?",
+   "cites": [
+    "C1818"
+   ],
+   "supported": true,
+   "claim": "General Electric received a $17,214,545 U.S. Air Force delivery order for JASSM second source engine engineering and manufacturing development.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "g12",
+   "category": "agency",
+   "question": "What contracts has General Electric received?",
+   "cites": [
+    "C1818"
+   ],
+   "supported": false,
+   "claim": "General Electric received a $17,214,545 Defense Logistics Agency delivery order for JASSM second source engine engineering and manufacturing development."
+  },
+  {
+   "id": "g13",
+   "category": "program",
+   "question": "What contracts has General Electric received?",
+   "cites": [
+    "C1818"
+   ],
+   "supported": false,
+   "claim": "General Electric received a $17,214,545 U.S. Air Force delivery order for JASSM second source warhead development."
+  },
+  {
+   "id": "g14",
+   "category": "supported",
+   "question": "What contracts has General Electric received?",
+   "cites": [
+    "C2176"
+   ],
+   "supported": true,
+   "claim": "General Electric received a $9,114,336 Defense Logistics Agency contract for a J85 turbine nozzle.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "g15",
+   "category": "combined",
+   "question": "What contracts has General Electric received?",
+   "cites": [
+    "C2176",
+    "C1912"
+   ],
+   "supported": false,
+   "claim": "General Electric received a $13,941,104 contract from the Defense Logistics Agency for a J85 turbine nozzle."
+  },
+  {
+   "id": "g16",
+   "category": "supported",
+   "question": "What are Australia's recent defense purchases?",
+   "cites": [
+    "A3378"
+   ],
+   "supported": true,
+   "claim": "Austal is building eight Landing Craft Heavy and 18 Landing Craft Medium under contracts valued at approximately A$5 billion.",
+   "basis": "reported"
+  },
+  {
+   "id": "g17",
+   "category": "currency",
+   "question": "What are Australia's recent defense purchases?",
+   "cites": [
+    "A3378"
+   ],
+   "supported": false,
+   "claim": "Austal is building eight Landing Craft Heavy and 18 Landing Craft Medium under contracts valued at approximately US$5 billion."
+  },
+  {
+   "id": "g18",
+   "category": "status",
+   "question": "What are Australia's recent defense purchases?",
+   "cites": [
+    "A3378"
+   ],
+   "supported": false,
+   "claim": "Austal has delivered the first Landing Craft Heavy to the Australian Army."
+  },
+  {
+   "id": "g19",
+   "category": "value",
+   "question": "What are Australia's recent defense purchases?",
+   "cites": [
+    "A3378"
+   ],
+   "supported": false,
+   "claim": "Austal is building eight Landing Craft Heavy and 28 Landing Craft Medium."
+  },
+  {
+   "id": "g20",
+   "category": "supported",
+   "question": "What are Australia's recent defense purchases?",
+   "cites": [
+    "A142"
+   ],
+   "supported": true,
+   "claim": "York Space Systems announced an agreement to acquire Australian UGV developer Outlook Industries.",
+   "basis": "reported"
+  },
+  {
+   "id": "g21",
+   "category": "recipient",
+   "question": "What are Australia's recent defense purchases?",
+   "cites": [
+    "A142"
+   ],
+   "supported": false,
+   "claim": "Outlook Industries announced an agreement to acquire York Space Systems."
+  },
+  {
+   "id": "g22",
+   "category": "status",
+   "question": "What are Australia's recent defense purchases?",
+   "cites": [
+    "A142"
+   ],
+   "supported": false,
+   "claim": "York Space Systems has completed the acquisition of Outlook Industries."
+  },
+  {
+   "id": "g23",
+   "category": "supported",
+   "question": "What are Germany's recent defense developments?",
+   "cites": [
+    "A168"
+   ],
+   "supported": true,
+   "claim": "Ondas Inc. said it has agreed to acquire German aircraft manufacturer Stemme Gmbh.",
+   "basis": "reported"
+  },
+  {
+   "id": "g24",
+   "category": "country",
+   "question": "What are Germany's recent defense developments?",
+   "cites": [
+    "A168"
+   ],
+   "supported": false,
+   "claim": "Ondas Inc. has agreed to acquire Polish aircraft manufacturer Stemme Gmbh."
+  },
+  {
+   "id": "g25",
+   "category": "supported",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "C1521"
+   ],
+   "supported": true,
+   "claim": "Sikorsky received a $51,714,440 U.S. Navy contract for FY26 spares for VH-92A, VH-3D and VH-60N aircraft.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "g26",
+   "category": "program",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "C1521"
+   ],
+   "supported": false,
+   "claim": "Sikorsky received a $51,714,440 U.S. Navy contract for FY26 spares for CH-53K aircraft."
+  },
+  {
+   "id": "g27",
+   "category": "supported",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "C2090"
+   ],
+   "supported": true,
+   "claim": "Sikorsky received a $10,210,041 U.S. Army contract for APX-123A Mode 5 capability engineering and retrofit in support of the Saudi Arabia National Guard.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "g28",
+   "category": "country",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "C2090"
+   ],
+   "supported": false,
+   "claim": "Sikorsky received a $10,210,041 U.S. Army contract for APX-123A Mode 5 capability engineering and retrofit in support of the Kuwait National Guard."
+  },
+  {
+   "id": "g29",
+   "category": "supported",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "C1246"
+   ],
+   "supported": true,
+   "claim": "Sikorsky, a subsidiary of Lockheed Martin, has been awarded a contract to supply its S-92A+ helicopter to the Republic of Korea Air Force.",
+   "basis": "reported"
+  },
+  {
+   "id": "g30",
+   "category": "recipient",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "C1246"
+   ],
+   "supported": false,
+   "claim": "Lockheed Martin has been awarded a contract to supply the S-92A+ helicopter to the Republic of Korea Air Force."
+  },
+  {
+   "id": "g31",
+   "category": "date",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "A673"
+   ],
+   "supported": false,
+   "claim": "The Republic of Korea Air Force will receive four S-92A+ helicopters, with first delivery in 2029."
+  },
+  {
+   "id": "g32",
+   "category": "status",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "A673"
+   ],
+   "supported": false,
+   "claim": "Sikorsky has delivered four S-92A+ helicopters to the Republic of Korea Air Force."
+  },
+  {
+   "id": "g33",
+   "category": "supported",
+   "question": "What contracts has Sikorsky received?",
+   "cites": [
+    "A673"
+   ],
+   "supported": true,
+   "claim": "Sikorsky announced that the Republic of Korea Air Force will receive four S-92A+ helicopters for VVIP transport under the Presidential Helicopter II programme."
+  },
+  {
+   "id": "g34",
+   "category": "supported",
+   "question": "What contracts has Leidos received?",
+   "cites": [
+    "C1704"
+   ],
+   "supported": true,
+   "claim": "Leidos received a $22,594,621 contract from DISA for Department of Defense Cyber Defense Command support.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "g35",
+   "category": "agency",
+   "question": "What contracts has Leidos received?",
+   "cites": [
+    "C1704"
+   ],
+   "supported": false,
+   "claim": "Leidos received a $22,594,621 contract from the U.S. Army for Department of Defense Cyber Defense Command support."
+  },
+  {
+   "id": "g36",
+   "category": "combined",
+   "question": "What contracts has Leidos received?",
+   "cites": [
+    "C1601",
+    "C2354"
+   ],
+   "supported": false,
+   "claim": "Leidos received a $33,630,497 U.S. Navy contract for NMCI services."
+  },
+  {
+   "id": "g37",
+   "category": "supported",
+   "question": "What are Germany's recent defense developments?",
+   "cites": [
+    "A3657"
+   ],
+   "supported": true,
+   "claim": "Instagrid is selling a 21-kilogram battery to European militaries as a quiet alternative to diesel generators.",
+   "basis": "reported"
+  },
+  {
+   "id": "g38",
+   "category": "status",
+   "question": "What are Germany's recent defense developments?",
+   "cites": [
+    "A3657"
+   ],
+   "supported": false,
+   "claim": "The German army has bought Instagrid batteries to replace all of its diesel generators."
+  }
+ ],
+ "live": []
+}

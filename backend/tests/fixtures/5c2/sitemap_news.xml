@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+<url><loc>https://mod.example/press/2026/11/frigates</loc><lastmod>2026-11-12T08:00:00Z</lastmod><news:news><news:title>Frigate contract signed</news:title><news:publication_date>2026-11-12T07:30:00Z</news:publication_date></news:news></url>
+<url><loc>https://mod.example/press/2026/11/exercise</loc><lastmod>2026-11-03</lastmod></url>
+<url><loc>https://evil.example/off-site</loc><lastmod>2026-11-03</lastmod></url>
+</urlset>

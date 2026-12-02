@@ -1,0 +1,172 @@
+# Phase 5C-2 discovery candidates: sites probed (read-only, robots.txt first) for a permitted channel. NOT sources: a candidate becomes a source only
+# when its probe decision is "adopt" and it is added to sources.yaml. Every probe result (adopt / reject / retry + reason) is stored in source_probes.
+# class: government | intergovernmental | company | media | state-media   (state-media outlets are flagged and capped at `reported`)
+# lang: ISO 639-1 of the site's primary publication language (we ingest the language the site publishes; wave-2 languages stay inactive until evaluated)
+# feeds / sitemap / list+sel: optional hints; autodiscovery and /robots.txt sitemaps are always tried.
+candidates:
+  # ---- Eastern / Central Europe
+  - {key: cz_mocr, country: CZ, lang: cs, class: government, home: https://mocr.army.cz/}
+  - {key: sk_mosr, country: SK, lang: sk, class: government, home: https://www.mosr.sk/}
+  - {key: ro_mapn, country: RO, lang: ro, class: government, home: https://www.mapn.ro/}
+  - {key: bg_mod, country: BG, lang: bg, class: government, home: https://www.mod.bg/en/}
+  - {key: hr_morh, country: HR, lang: hr, class: government, home: https://www.morh.hr/}
+  - {key: lt_kam, country: LT, lang: lt, class: government, home: https://kam.lt/en/}
+  - {key: lv_mod, country: LV, lang: lv, class: government, home: https://www.mod.gov.lv/en}
+  - {key: ee_kaitse, country: EE, lang: et, class: government, home: https://kaitseministeerium.ee/en}
+  - {key: gr_mod, country: GR, lang: el, class: government, home: https://www.mod.mil.gr/en/}
+  - {key: pl_mon, country: PL, lang: pl, class: government, home: https://www.gov.pl/web/obrona-narodowa, feeds: ["https://www.gov.pl/web/obrona-narodowa/rss"]}
+  - {key: pl_au, country: PL, lang: pl, class: government, home: https://www.gov.pl/web/agencja-uzbrojenia, feeds: ["https://www.gov.pl/web/agencja-uzbrojenia/rss"]}
+  - {key: ua_mod, country: UA, lang: uk, class: government, home: https://www.mil.gov.ua/}
+  - {key: rs_mod, country: RS, lang: sr, class: government, home: https://www.mod.gov.rs/eng/}
+  - {key: fi_pv, country: FI, lang: fi, class: government, home: https://puolustusvoimat.fi/}
+  - {key: se_fmv, country: SE, lang: sv, class: government, home: https://www.fmv.se/}
+  - {key: no_fma, country: "NO", lang: "no", class: government, home: https://www.forsvaretsmateriell.no/}
+  - {key: dk_fmi, country: DK, lang: da, class: government, home: https://www.fmi.dk/}
+  - {key: nl_defensie, country: NL, lang: nl, class: government, home: https://www.defensie.nl/actueel/nieuws}
+  - {key: be_defence, country: BE, lang: fr, class: government, home: https://www.mil.be/en/}
+  - {key: ch_vbs, country: CH, lang: de, class: government, home: https://www.vbs.admin.ch/en}
+  - {key: at_bmlv, country: AT, lang: de, class: government, home: https://www.bmlv.gv.at/}
+  # ---- Western Europe / alliance
+  - {key: fr_armees, country: FR, lang: fr, class: government, home: https://www.defense.gouv.fr/}
+  - {key: de_bmvg, country: DE, lang: de, class: government, home: https://www.bmvg.de/de}
+  - {key: es_defensa, country: ES, lang: es, class: government, home: https://www.defensa.gob.es/}
+  - {key: it_difesa, country: IT, lang: it, class: government, home: https://www.difesa.it/}
+  - {key: pt_defesa, country: PT, lang: pt, class: government, home: https://www.defesa.gov.pt/}
+  - {key: nato_news, country: INT, lang: en, class: intergovernmental, home: https://www.nato.int/cps/en/natohq/news.htm}
+  - {key: nspa, country: INT, lang: en, class: intergovernmental, home: https://www.nspa.nato.int/}
+  - {key: eda, country: INT, lang: en, class: intergovernmental, home: https://eda.europa.eu/news-and-events/news}
+  - {key: eeas_defence, country: INT, lang: en, class: intergovernmental, home: https://www.eeas.europa.eu/eeas/security-and-defence_en}
+  - {key: eu_defis, country: INT, lang: en, class: intergovernmental, home: https://defence-industry-space.ec.europa.eu/}
+  - {key: occar, country: INT, lang: en, class: intergovernmental, home: https://www.occar.int/}
+  # ---- Middle East and North Africa
+  - {key: sa_gama, country: SA, lang: en, class: government, home: https://gama.gov.sa/}
+  - {key: sa_gami, country: SA, lang: en, class: government, home: https://gami.gov.sa/}
+  - {key: ae_edge, country: AE, lang: en, class: company, home: https://www.edgegroup.com/en/news}
+  - {key: ae_tawazun, country: AE, lang: en, class: government, home: https://www.tawazun.ae/}
+  - {key: qa_mod, country: QA, lang: ar, class: government, home: https://www.mod.gov.qa/}
+  - {key: jo_jaf, country: JO, lang: ar, class: government, home: https://www.jaf.mil.jo/}
+  - {key: il_mod, country: IL, lang: he, class: government, home: https://www.gov.il/en/departments/ministry_of_defense/govil-landing-page}
+  - {key: il_idf, country: IL, lang: en, class: government, home: https://www.idf.il/en/}
+  - {key: eg_mod, country: EG, lang: ar, class: government, home: https://www.mod.gov.eg/}
+  - {key: ma_far, country: MA, lang: fr, class: government, home: https://www.far-maroc.ma/}
+  - {key: tr_msb, country: TR, lang: tr, class: government, home: https://www.msb.gov.tr/}
+  - {key: tr_ssb, country: TR, lang: tr, class: government, home: https://www.ssb.gov.tr/}
+  - {key: ir_tehrantimes, country: IR, lang: en, class: state-media, home: https://www.tehrantimes.com/}
+  # ---- Sub-Saharan Africa
+  - {key: za_dod, country: ZA, lang: en, class: government, home: https://www.dod.mil.za/}
+  - {key: za_armscor, country: ZA, lang: en, class: government, home: https://www.armscor.co.za/}
+  - {key: ng_army, country: NG, lang: en, class: government, home: https://army.mil.ng/}
+  - {key: ng_dhq, country: NG, lang: en, class: government, home: https://defence.gov.ng/}
+  - {key: et_mod, country: ET, lang: en, class: government, home: https://www.mod.gov.et/}
+  - {key: tz_tpdf, country: TZ, lang: en, class: government, home: https://www.modans.go.tz/}
+  - {key: ug_updf, country: UG, lang: en, class: government, home: https://www.updf.go.ug/}
+  - {key: sn_armees, country: SN, lang: fr, class: government, home: https://www.forcesarmees.sn/}
+  - {key: bw_mod, country: BW, lang: en, class: government, home: https://www.gov.bw/ministries/ministry-defence-and-security}
+  - {key: zm_mod, country: ZM, lang: en, class: government, home: https://www.mod.gov.zm/}
+  # ---- Central and South Asia
+  - {key: in_pib_mod, country: IN, lang: en, class: government, home: https://pib.gov.in/, feeds: ["https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"]}
+  - {key: in_mod, country: IN, lang: en, class: government, home: https://mod.gov.in/}
+  - {key: in_drdo, country: IN, lang: en, class: government, home: https://www.drdo.gov.in/}
+  - {key: in_hal, country: IN, lang: en, class: company, home: https://hal-india.co.in/}
+  - {key: in_bel, country: IN, lang: en, class: company, home: https://bel-india.in/}
+  - {key: pk_ispr, country: PK, lang: en, class: government, home: https://www.ispr.gov.pk/}
+  - {key: bd_ispr, country: BD, lang: en, class: government, home: https://www.ispr.mil.bd/}
+  - {key: lk_mod, country: LK, lang: en, class: government, home: https://www.defence.lk/}
+  - {key: kz_mod, country: KZ, lang: ru, class: government, home: "https://www.gov.kz/memleket/entities/mod?lang=en"}
+  - {key: uz_mod, country: UZ, lang: uz, class: government, home: https://mudofaa.uz/}
+  # ---- East and South-East Asia, Pacific
+  - {key: au_defence, country: AU, lang: en, class: government, home: https://www.defence.gov.au/news-events/news}
+  - {key: nz_nzdf, country: NZ, lang: en, class: government, home: https://www.nzdf.mil.nz/}
+  - {key: jp_mod, country: JP, lang: ja, class: government, home: https://www.mod.go.jp/j/}
+  - {key: jp_atla, country: JP, lang: ja, class: government, home: https://www.mod.go.jp/atla/}
+  - {key: kr_mnd, country: KR, lang: ko, class: government, home: https://www.mnd.go.kr/}
+  - {key: kr_dapa, country: KR, lang: ko, class: government, home: https://www.dapa.go.kr/}
+  - {key: tw_mnd, country: TW, lang: en, class: government, home: https://www.mnd.gov.tw/english/}
+  - {key: ph_dnd, country: PH, lang: en, class: government, home: https://www.dnd.gov.ph/}
+  - {key: my_mindef, country: MY, lang: en, class: government, home: https://www.mod.gov.my/en/}
+  - {key: th_mod, country: TH, lang: en, class: government, home: https://www.mod.go.th/en/}
+  - {key: vn_mod, country: VN, lang: en, class: government, home: https://en.qdnd.vn/}
+  - {key: cn_mod, country: CN, lang: zh, class: state-media, home: http://eng.mod.gov.cn/}
+  - {key: cn_chinadaily_mil, country: CN, lang: en, class: state-media, home: https://www.chinadaily.com.cn/china/military}
+  - {key: ru_mod, country: RU, lang: ru, class: state-media, home: https://eng.mil.ru/}
+  - {key: ru_tass_def, country: RU, lang: en, class: state-media, home: https://tass.com/defense}
+  # ---- Latin America
+  - {key: ar_defensa, country: AR, lang: es, class: government, home: https://www.argentina.gob.ar/defensa}
+  - {key: cl_defensa, country: CL, lang: es, class: government, home: https://www.defensa.cl/}
+  - {key: co_mindefensa, country: CO, lang: es, class: government, home: https://www.mindefensa.gov.co/}
+  - {key: mx_sedena, country: MX, lang: es, class: government, home: https://www.gob.mx/sedena}
+  - {key: pe_mindef, country: PE, lang: es, class: government, home: https://www.gob.pe/mindef}
+  - {key: uy_mdn, country: UY, lang: es, class: government, home: https://www.gub.uy/ministerio-defensa-nacional}
+  - {key: br_defesa, country: BR, lang: pt, class: government, home: https://www.gov.br/defesa/pt-br}
+  - {key: br_embraer, country: BR, lang: pt, class: company, home: https://embraer.com/global/en/news}
+  # ---- Company newsrooms (announcements; capped at `announced`)
+  - {key: co_rheinmetall, country: DE, lang: en, class: company, home: https://www.rheinmetall.com/en/media/news-watch}
+  - {key: co_hensoldt, country: DE, lang: en, class: company, home: https://www.hensoldt.net/news}
+  - {key: co_saab, country: SE, lang: en, class: company, home: https://www.saab.com/newsroom/press-releases}
+  - {key: co_leonardo, country: IT, lang: en, class: company, home: https://www.leonardo.com/en/press-release-all}
+  - {key: co_fincantieri, country: IT, lang: en, class: company, home: https://www.fincantieri.com/en/media/press-releases/}
+  - {key: co_thales, country: FR, lang: en, class: company, home: https://www.thalesgroup.com/en/news-centre/press-releases}
+  - {key: co_naval_group, country: FR, lang: en, class: company, home: https://www.naval-group.com/en/news}
+  - {key: co_safran, country: FR, lang: en, class: company, home: https://www.safran-group.com/media}
+  - {key: co_mbda, country: INT, lang: en, class: company, home: https://www.mbda-systems.com/press-releases}
+  - {key: co_airbus_def, country: INT, lang: en, class: company, home: https://www.airbus.com/en/newsroom/press-releases}
+  - {key: co_bae, country: GB, lang: en, class: company, home: https://www.baesystems.com/en/media-centre}
+  - {key: co_babcock, country: GB, lang: en, class: company, home: https://www.babcockinternational.com/news-and-media/}
+  - {key: co_qinetiq, country: GB, lang: en, class: company, home: https://www.qinetiq.com/en/news}
+  - {key: co_kongsberg, country: "NO", lang: en, class: company, home: https://www.kongsberg.com/newsroom/}
+  - {key: co_nammo, country: "NO", lang: en, class: company, home: https://www.nammo.com/news/}
+  - {key: co_patria, country: FI, lang: en, class: company, home: https://www.patria.fi/news-and-media/}
+  - {key: co_czg, country: CZ, lang: en, class: company, home: https://czechoslovakgroup.cz/en/news}
+  - {key: co_pgz, country: PL, lang: pl, class: company, home: https://www.pgzsa.pl/}
+  - {key: co_aselsan, country: TR, lang: en, class: company, home: https://www.aselsan.com/en/news}
+  - {key: co_roketsan, country: TR, lang: en, class: company, home: https://www.roketsan.com.tr/en/media}
+  - {key: co_baykar, country: TR, lang: en, class: company, home: https://baykartech.com/en/press/}
+  - {key: co_elbit, country: IL, lang: en, class: company, home: https://elbitsystems.com/media/press-releases/}
+  - {key: co_iai, country: IL, lang: en, class: company, home: https://www.iai.co.il/media-center}
+  - {key: co_rafael, country: IL, lang: en, class: company, home: https://www.rafael.co.il/press/}
+  - {key: co_hanwha, country: KR, lang: en, class: company, home: https://www.hanwhaaerospace.com/eng/pr/news}
+  - {key: co_kai, country: KR, lang: en, class: company, home: https://www.koreaaero.com/EN/PR/News.aspx}
+  - {key: co_hyundai_rotem, country: KR, lang: en, class: company, home: https://www.hyundai-rotem.co.kr/en/}
+  - {key: co_mhi, country: JP, lang: en, class: company, home: https://www.mhi.com/news}
+  - {key: co_khi, country: JP, lang: en, class: company, home: https://global.kawasaki.com/en/corp/newsroom/}
+  - {key: co_st_eng, country: SG, lang: en, class: company, home: https://www.stengg.com/en/newsroom/}
+  - {key: co_paramount, country: ZA, lang: en, class: company, home: https://www.paramountgroup.com/news}
+  - {key: co_denel, country: ZA, lang: en, class: company, home: https://www.denel.co.za/news}
+  - {key: co_ukroboronprom, country: UA, lang: en, class: company, home: https://ukroboronprom.com.ua/en}
+  - {key: co_hanhwa_ocean, country: KR, lang: en, class: company, home: https://www.hanwhaocean.com/english/}
+  - {key: co_ihi, country: JP, lang: en, class: company, home: https://www.ihi.co.jp/en/news/}
+  - {key: co_cmn, country: CH, lang: en, class: company, home: https://www.ruag.ch/en/news}
+  # ---- Regional and specialist defence press (headline + snippet + link only)
+  - {key: pr_defence24, country: PL, lang: pl, class: media, home: https://defence24.pl/}
+  - {key: pr_defence24_en, country: PL, lang: en, class: media, home: https://defence24.com/}
+  - {key: pr_opex360, country: FR, lang: fr, class: media, home: https://www.opex360.com/}
+  - {key: pr_hartpunkt, country: DE, lang: de, class: media, home: https://hartpunkt.de/}
+  - {key: pr_infodefensa, country: ES, lang: es, class: media, home: https://www.infodefensa.com/}
+  - {key: pr_defensa_com, country: ES, lang: es, class: media, home: https://www.defensa.com/}
+  - {key: pr_zonamilitar, country: AR, lang: es, class: media, home: https://zona-militar.com/}
+  - {key: pr_defesaaereanaval, country: BR, lang: pt, class: media, home: https://www.defesaaereanaval.com.br/}
+  - {key: pr_poder_naval, country: BR, lang: pt, class: media, home: https://www.naval.com.br/}
+  - {key: pr_analisi_difesa, country: IT, lang: it, class: media, home: https://www.analisidifesa.it/}
+  - {key: pr_savunmasanayist, country: TR, lang: tr, class: media, home: https://www.savunmasanayist.com/}
+  - {key: pr_defenceturkey, country: TR, lang: en, class: media, home: https://www.defenceturkey.com/}
+  - {key: pr_forsvaretsforum, country: "NO", lang: "no", class: media, home: https://forsvaretsforum.no/}
+  - {key: pr_forsvar_sakerhet, country: SE, lang: sv, class: media, home: https://www.forsvarsmakten.se/}
+  - {key: pr_militarnyi, country: UA, lang: en, class: media, home: https://militarnyi.com/en/}
+  - {key: pr_kyivindep_mil, country: UA, lang: en, class: media, home: https://kyivindependent.com/}
+  - {key: pr_defence_connect, country: AU, lang: en, class: media, home: https://www.defenceconnect.com.au/}
+  - {key: pr_defence_industry_eu, country: INT, lang: en, class: media, home: https://defence-industry.eu/}
+  - {key: pr_armyrecognition, country: INT, lang: en, class: media, home: https://www.armyrecognition.com/}
+  - {key: pr_defenseaerospace, country: INT, lang: en, class: media, home: https://www.defense-aerospace.com/}
+  - {key: pr_eurasiantimes, country: IN, lang: en, class: media, home: https://www.eurasiantimes.com/}
+  - {key: pr_idrw, country: IN, lang: en, class: media, home: https://idrw.org/}
+  - {key: pr_defencestar, country: IN, lang: en, class: media, home: https://www.defencestar.in/}
+  - {key: pr_thedefensepost, country: INT, lang: en, class: media, home: https://thedefensepost.com/}
+  - {key: pr_defencetalk, country: INT, lang: en, class: media, home: https://www.defensetalk.com/}
+  - {key: pr_janes_news, country: GB, lang: en, class: media, home: https://www.janes.com/osint-insights/defence-news}
+  - {key: pr_alma, country: IL, lang: en, class: media, home: https://israeldefense.co.il/en}
+  - {key: pr_alarabiya_def, country: SA, lang: en, class: media, home: https://english.alarabiya.net/tag/defense}
+  - {key: pr_defenceweb_za, country: ZA, lang: en, class: media, home: https://www.defenceweb.co.za/}
+  - {key: pr_military_africa, country: INT, lang: en, class: media, home: https://www.military.africa/}
+  - {key: pr_thaimilitary, country: TH, lang: en, class: media, home: https://www.thaiarmedforce.com/}
+  - {key: pr_jp_defensenews, country: JP, lang: ja, class: media, home: https://www.kokubou.jp/}
+  - {key: pr_yna_defence, country: KR, lang: en, class: media, home: https://en.yna.co.kr/national/defense}

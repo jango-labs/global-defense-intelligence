@@ -1,0 +1,268 @@
+{
+ "at": "2026-11-12T21:54:53.058Z",
+ "base": "http://127.0.0.1:8880",
+ "passed": 52,
+ "total": 52,
+ "results": [
+  {
+   "name": "globe renders (non-blank WebGL output)",
+   "ok": true,
+   "detail": "25170 bytes"
+  },
+  {
+   "name": "real country geometry loaded",
+   "ok": true,
+   "detail": "241 Natural Earth features"
+  },
+  {
+   "name": "automatic rotation when idle",
+   "ok": true,
+   "detail": "camera moved 0.432"
+  },
+  {
+   "name": "country colours come from the database",
+   "ok": true,
+   "detail": "63/63 match; 63 features coloured; API reports 62 countries"
+  },
+  {
+   "name": "legend shows actual last-update time",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "hover identifies country in tooltip",
+   "ok": true,
+   "detail": "Algeria"
+  },
+  {
+   "name": "hover pauses automatic rotation",
+   "ok": true,
+   "detail": "moved 0.0000"
+  },
+  {
+   "name": "click selects country and opens panel",
+   "ok": true,
+   "detail": "Algeria"
+  },
+  {
+   "name": "selected country is smoothly centred",
+   "ok": true,
+   "detail": "facing=1.000"
+  },
+  {
+   "name": "rotation stays paused while a country is selected",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "drag rotates the globe",
+   "ok": true,
+   "detail": "moved 1.61"
+  },
+  {
+   "name": "drag does not change the selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "zoom limited (min distance)",
+   "ok": true,
+   "detail": "1.420"
+  },
+  {
+   "name": "zoom limited (max distance)",
+   "ok": true,
+   "detail": "6.500"
+  },
+  {
+   "name": "country switching updates the panel",
+   "ok": true,
+   "detail": "United States of America (121 articles/7d)"
+  },
+  {
+   "name": "latest three stories shown initially",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "articles link to the original publication",
+   "ok": true,
+   "detail": "https://breakingdefense.com/2026/11/hegseth-seeks-to-elevate-top-sof-civilian-to-service-secretary-equivalent/"
+  },
+  {
+   "name": "More News loads additional results (incremental)",
+   "ok": true,
+   "detail": "3 -> 13"
+  },
+  {
+   "name": "five domains incl. Cyber & AI with counts",
+   "ok": true,
+   "detail": "[{\"label\":\"Air\",\"n\":36},{\"label\":\"Land\",\"n\":32},{\"label\":\"Sea\",\"n\":23},{\"label\":\"Space\",\"n\":10},{\"label\":\"Cyber & AI\",\"n\":14}]"
+  },
+  {
+   "name": "domain switching filters news (Air)",
+   "ok": true,
+   "detail": "3 items"
+  },
+  {
+   "name": "date range filter applies",
+   "ok": true,
+   "detail": "3 items within 24h"
+  },
+  {
+   "name": "panel closes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "clicking empty space dismisses the selection",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "live global feed lists recent stories",
+   "ok": true,
+   "detail": "8"
+  },
+  {
+   "name": "feed entry centres the globe and opens the article",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Escape closes the panel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "briefing opens with all sections",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "briefing statements carry source citations",
+   "ok": true,
+   "detail": "107 citation links"
+  },
+  {
+   "name": "search returns matching articles",
+   "ok": true,
+   "detail": "63 matching article"
+  },
+  {
+   "name": "search date presets narrow results",
+   "ok": true,
+   "detail": "63 -> 18"
+  },
+  {
+   "name": "sources dialog lists sources with health",
+   "ok": true,
+   "detail": "47 rows"
+  },
+  {
+   "name": "keyboard arrows rotate the globe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no overlap between fixed panels (desktop)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no horizontal scrolling",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "axe: no serious/critical accessibility violations",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "name": "JS heap within budget (< 250 MB)",
+   "ok": true,
+   "detail": "56 MB"
+  },
+  {
+   "name": "smooth rendering (>= 45 fps desktop)",
+   "ok": true,
+   "detail": "61 fps"
+  },
+  {
+   "name": "no console errors (desktop)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rendering pauses when the tab is hidden",
+   "ok": true,
+   "detail": "camera moved 0"
+  },
+  {
+   "name": "reduced-motion preference disables auto-rotation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: feed is a collapsible overlay",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: feed opens on demand",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: tap selects a country",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no horizontal scrolling (tablet)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no console errors (tablet)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile: header items do not overlap",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "mobile: bottom-sheet country intelligence",
+   "ok": true,
+   "detail": "{\"top\":337.609375,\"bottom\":844,\"h\":844}"
+  },
+  {
+   "name": "mobile: selected country visible above the sheet",
+   "ok": true,
+   "detail": "y=200 sheetTop=338"
+  },
+  {
+   "name": "no horizontal scrolling (mobile)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "no console errors (mobile)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "2D map fallback when WebGL is unavailable",
+   "ok": true,
+   "detail": "242 country paths"
+  },
+  {
+   "name": "fallback map supports country selection",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

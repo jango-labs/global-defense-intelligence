@@ -1,0 +1,127 @@
+{
+ "split": "dev",
+ "model_tiebreak": true,
+ "label_status": "model-assisted; not human-verified",
+ "overall": {
+  "n": 269,
+  "precision": 0.908,
+  "recall": 0.859,
+  "tp": 177,
+  "fp": 18,
+  "fn": 29
+ },
+ "by_language": {
+  "da": {
+   "n": 4,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tp": 4,
+   "fp": 0,
+   "fn": 0
+  },
+  "de": {
+   "n": 22,
+   "precision": 0.929,
+   "recall": 0.765,
+   "tp": 13,
+   "fp": 1,
+   "fn": 4
+  },
+  "en": {
+   "n": 79,
+   "precision": 0.938,
+   "recall": 0.953,
+   "tp": 61,
+   "fp": 4,
+   "fn": 3
+  },
+  "es": {
+   "n": 42,
+   "precision": 0.865,
+   "recall": 0.914,
+   "tp": 32,
+   "fp": 5,
+   "fn": 3
+  },
+  "fr": {
+   "n": 13,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tp": 13,
+   "fp": 0,
+   "fn": 0
+  },
+  "hr": {
+   "n": 11,
+   "precision": 0.5,
+   "recall": 0.333,
+   "tp": 1,
+   "fp": 1,
+   "fn": 2
+  },
+  "hu": {
+   "n": 15,
+   "precision": 0.9,
+   "recall": 0.9,
+   "tp": 9,
+   "fp": 1,
+   "fn": 1
+  },
+  "id": {
+   "n": 10,
+   "precision": 0.5,
+   "recall": 0.75,
+   "tp": 3,
+   "fp": 3,
+   "fn": 1
+  },
+  "it": {
+   "n": 8,
+   "precision": 0.8,
+   "recall": 0.8,
+   "tp": 4,
+   "fp": 1,
+   "fn": 1
+  },
+  "nl": {
+   "n": 16,
+   "precision": 1.0,
+   "recall": 0.571,
+   "tp": 8,
+   "fp": 0,
+   "fn": 6
+  },
+  "pl": {
+   "n": 2,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  "pt": {
+   "n": 31,
+   "precision": 0.875,
+   "recall": 0.636,
+   "tp": 14,
+   "fp": 2,
+   "fn": 8
+  },
+  "tr": {
+   "n": 16,
+   "precision": 1.0,
+   "recall": 1.0,
+   "tp": 13,
+   "fp": 0,
+   "fn": 0
+  }
+ },
+ "unambiguous_only": {
+  "n": 162,
+  "precision": 0.985,
+  "recall": 0.956,
+  "tp": 131,
+  "fp": 2,
+  "fn": 6
+ }
+}

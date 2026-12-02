@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 0 188 240" role="img" aria-label="Global Defense Intelligence emblem"><defs>
+<linearGradient id="f-silver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f9fc"/><stop offset=".42" stop-color="#aeb7c1"/><stop offset=".55" stop-color="#6b747e"/><stop offset="1" stop-color="#d3dae1"/></linearGradient>
+<linearGradient id="f-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eef2f6"/><stop offset=".5" stop-color="#7d8791"/><stop offset="1" stop-color="#c3cbd3"/></linearGradient>
+<linearGradient id="f-gun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3640"/><stop offset="1" stop-color="#0d1217"/></linearGradient>
+<radialGradient id="f-field" cx=".5" cy=".42" r=".7"><stop offset="0" stop-color="#1c2530"/><stop offset="1" stop-color="#070a0e"/></radialGradient>
+<radialGradient id="f-sphere" cx=".34" cy=".28" r=".85"><stop offset="0" stop-color="#4b5a68"/><stop offset=".55" stop-color="#1c252e"/><stop offset="1" stop-color="#070b10"/></radialGradient>
+<radialGradient id="f-limb" cx=".5" cy=".5" r=".5"><stop offset=".82" stop-color="#9bad6e" stop-opacity="0"/><stop offset="1" stop-color="#9bad6e" stop-opacity=".35"/></radialGradient>
+<radialGradient id="f-glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#e5322d" stop-opacity=".9"/><stop offset=".4" stop-color="#e5322d" stop-opacity=".25"/><stop offset="1" stop-color="#e5322d" stop-opacity="0"/></radialGradient>
+<linearGradient id="f-sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9bad6e" stop-opacity="0"/><stop offset="1" stop-color="#9bad6e" stop-opacity=".5"/></linearGradient>
+</defs>
+<path d="M100 4 L182 30 V124 Q182 188 100 236 Q18 188 18 124 V30 Z" fill="url(#f-gun)" stroke="url(#f-rim)" stroke-width="7" stroke-linejoin="miter"/>
+<path d="M100 12 L174 35 V123 Q174 181 100 226 Q26 181 26 123 V35 Z" fill="url(#f-field)" stroke="#6f7f47" stroke-width="2"/>
+
+<circle cx="100" cy="104" r="52" fill="url(#f-sphere)"/>
+<path d="M93.36 54.54h0" stroke="#d6dee6" stroke-width="0.74" stroke-linecap="round" opacity="0.35" fill="none"/><path d="" stroke="#d6dee6" stroke-width="0.89" stroke-linecap="round" opacity="0.65" fill="none"/><path d="" stroke="#d6dee6" stroke-width="1.05" stroke-linecap="round" opacity="0.95" fill="none"/>
+<circle cx="100" cy="104" r="52" fill="url(#f-limb)"/><circle cx="100" cy="104" r="52" fill="none" stroke="url(#f-rim)" stroke-width="3"/>
+<g class="" style=""><circle cx="88.1" cy="75.87" r="9" fill="url(#f-glow)"/><circle cx="88.1" cy="75.87" r="3.2" fill="#e5322d"/></g><g class="" style=""><circle cx="102.36" cy="91.4" r="9" fill="url(#f-glow)"/><circle cx="102.36" cy="91.4" r="3.2" fill="#e5322d"/></g>
+
+</svg>

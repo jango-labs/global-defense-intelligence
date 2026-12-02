@@ -1,0 +1,10 @@
+export const PALETTE: Record<string, string>;
+export const VIEW: { w: number; h: number; cx: number; cy: number; r: number };
+export const SHIELD: string; export const SHIELD_INNER: string;
+export const NODES: number[][]; export const LINKS: number[][];
+export function project(lon: number, lat: number, lon0: number, lat0: number, cx: number, cy: number, r: number): { x: number; y: number; z: number };
+export function defs(u: string): string;
+export function network(lon0: number, lat0: number, cx: number, cy: number, r: number, lift?: number): { links: string; nodes: { x: number; y: number }[] };
+export function plate(u: string, cx?: number, y?: number, w?: number, h?: number): string;
+export function emblemSVG(o?: { detail?: 'full' | 'compact' | 'icon'; animated?: boolean; uid?: string; lon0?: number; lat0?: number; bare?: boolean }): string;
+export function frameParts(uid: string): { shield: string; lower: string };

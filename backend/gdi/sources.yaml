@@ -1,0 +1,222 @@
+# GDI source registry. Verified live on 2026-11-12 with scripts/probe_sources.py (status, parse, freshness, robots.txt).
+# access:
+#   rss        official RSS/Atom feed, robots.txt permits fetching it; title/link/date/feed excerpt stored, article linked
+#   link-only  no permitted automated channel (blocked, paywalled, robots-disallowed or no public feed): listed, never fetched
+# kind: journalism | official | analysis
+# images: true only where the feed itself supplies media for reader display (US Government imagery is generally public domain)
+# filter: true for general-interest sources; entries are kept only when the defense-relevance rules match
+# hint_domains: prior added to the domain classifier for specialist outlets
+# home: country an official source speaks for (used as primary country only when no other country is identified)
+
+sources:
+  # ---------- core defense trade press ----------
+  - {key: defensenews, name: Defense News, kind: journalism, homepage: https://www.defensenews.com, access: rss, us_centric: true, images: true,
+     feeds: ["https://www.defensenews.com/arc/outboundfeeds/rss/?outputType=xml"]}
+  - {key: breakingdefense, name: Breaking Defense, kind: journalism, homepage: https://breakingdefense.com, access: rss, us_centric: true,
+     feeds: ["https://breakingdefense.com/feed/", "https://breakingdefense.com/tag/middle-east/feed/"]}
+  - {key: defenseone, name: Defense One, kind: journalism, homepage: https://www.defenseone.com, access: rss, us_centric: true, images: true,
+     feeds: ["https://www.defenseone.com/rss/all/"]}
+  - {key: defensescoop, name: DefenseScoop, kind: journalism, homepage: https://defensescoop.com, access: rss, us_centric: true, hint_domains: [cyber_ai],
+     feeds: ["https://defensescoop.com/feed/"]}
+  - {key: c4isrnet, name: C4ISRNET, kind: journalism, homepage: https://www.c4isrnet.com, access: rss, us_centric: true, images: true, hint_domains: [cyber_ai],
+     feeds: ["https://www.c4isrnet.com/arc/outboundfeeds/rss/?outputType=xml"]}
+  - {key: militarytimes, name: Military Times, kind: journalism, homepage: https://www.militarytimes.com, access: rss, us_centric: true, images: true,
+     feeds: ["https://www.militarytimes.com/arc/outboundfeeds/rss/?outputType=xml"]}
+  - {key: airandspaceforces, name: Air & Space Forces Magazine, kind: journalism, homepage: https://www.airandspaceforces.com, access: rss, us_centric: true, images: true, hint_domains: [air, space],
+     feeds: ["https://www.airandspaceforces.com/feed/"]}
+  - {key: twz, name: The War Zone, kind: journalism, homepage: https://www.twz.com, access: rss, us_centric: true, images: true,
+     feeds: ["https://www.twz.com/feed"]}
+  - {key: defensedaily, name: Defense Daily, kind: journalism, homepage: https://www.defensedaily.com, access: rss, us_centric: true,
+     notes: "Subscription publication; feed exposes headlines and short teasers only. Only those are stored.",
+     feeds: ["https://www.defensedaily.com/feed/"]}
+  - {key: usni, name: USNI News, kind: journalism, homepage: https://news.usni.org, access: rss, us_centric: true, hint_domains: [sea],
+     feeds: ["https://news.usni.org/feed"]}
+  - {key: navalnews, name: Naval News, kind: journalism, homepage: https://www.navalnews.com, access: rss, hint_domains: [sea],
+     notes: "Returned 503 on the first probe, 200 on retry; health monitoring covers intermittent failures.",
+     feeds: ["https://www.navalnews.com/feed/"]}
+  - {key: spacenews, name: SpaceNews, kind: journalism, homepage: https://spacenews.com, access: rss, hint_domains: [space], filter: true,
+     feeds: ["https://spacenews.com/feed/"]}
+  - {key: airforcetech, name: Airforce Technology, kind: journalism, homepage: https://www.airforce-technology.com, access: rss, hint_domains: [air],
+     feeds: ["https://www.airforce-technology.com/feed/"]}
+  - {key: armytech, name: Army Technology, kind: journalism, homepage: https://www.army-technology.com, access: rss, hint_domains: [land],
+     feeds: ["https://www.army-technology.com/feed/"]}
+  - {key: navaltech, name: Naval Technology, kind: journalism, homepage: https://www.naval-technology.com, access: rss, hint_domains: [sea],
+     feeds: ["https://www.naval-technology.com/feed/"]}
+  - {key: defenceblog, name: Defence Blog, kind: journalism, homepage: https://defence-blog.com, access: rss,
+     feeds: ["https://defence-blog.com/feed/"]}
+
+  # ---------- official government / alliance sources ----------
+  - {key: dod_news, name: U.S. Department of Defense, kind: official, homepage: https://www.defense.gov, access: rss, images: true, home: US,
+     feeds: ["https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=945&max=20",
+             "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=20"]}
+  - {key: dod_contracts, name: U.S. DoD Contract Announcements, kind: official, homepage: https://www.defense.gov/News/Contracts/, access: rss, home: US,
+     feeds: ["https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=400&Site=945&max=10"]}
+  - {key: usaf, name: U.S. Air Force, kind: official, homepage: https://www.af.mil, access: rss, images: true, home: US, hint_domains: [air],
+     feeds: ["https://www.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1&max=20"]}
+  - {key: usnavy, name: U.S. Navy, kind: official, homepage: https://www.navy.mil, access: rss, images: true, home: US, hint_domains: [sea],
+     feeds: ["https://www.navy.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1067&max=20"]}
+  - {key: usarmy, name: U.S. Army, kind: official, homepage: https://www.army.mil, access: rss, home: US, hint_domains: [land],
+     feeds: ["https://www.army.mil/rss/static/1.xml"]}
+  - {key: spaceforce, name: U.S. Space Force, kind: official, homepage: https://www.spaceforce.mil, access: rss, images: true, home: US, hint_domains: [space],
+     feeds: ["https://www.spaceforce.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1060&max=20"]}
+  - {key: ukmod, name: UK Ministry of Defence, kind: official, homepage: https://www.gov.uk/government/organisations/ministry-of-defence, access: rss, home: GB,
+     notes: "GOV.UK content is published under the Open Government Licence v3.0.",
+     feeds: ["https://www.gov.uk/government/organisations/ministry-of-defence.atom"]}
+
+  - {key: usaspending, name: USAspending.gov (U.S. Treasury), kind: official, homepage: https://www.usaspending.gov, access: api, home: US,
+     notes: "Official federal award data API (public domain, no key). New Department of Defense contract awards >= $7.5M are ingested daily as confirmed contract records. FPDS data for DoD is published with a delay."}
+
+  # ---------- Phase 5B: international official procurement notices and statistics ----------
+  - {key: ted, name: TED — EU Tenders Electronic Daily, kind: official, homepage: https://ted.europa.eu, access: api, language: en,
+     licence: "EU Publications Office open data (exact reuse terms not machine-verified; notice text shown with attribution and a link to the original)", attribution: "Source: TED, Publications Office of the European Union",
+     notes: "Official EU public-procurement notices (search API, no key). Defence filter: military CPV codes or a defence-body buyer; civil security/fire/police notices are excluded."}
+  - {key: uk_fts, name: UK Find a Tender (Cabinet Office), kind: official, homepage: https://www.find-tender.service.gov.uk, access: api, home: GB,
+     licence: "Open Government Licence v3.0", attribution: "Contains public sector information licensed under the Open Government Licence v3.0",
+     notes: "Official UK contract award notices in OCDS format (no key). Defence filter: Ministry of Defence bodies or military CPV codes."}
+  - {key: austender, name: AusTender (Australian Government), kind: official, homepage: https://www.tenders.gov.au, access: api, home: AU,
+     licence: "CC BY 3.0 AU", attribution: "Source: AusTender, Department of Finance (Australia)",
+     notes: "Official Australian Government contract notices in OCDS format (no key). Defence filter: Department of Defence group buyers, contracts of AUD 1 million or more."}
+  - {key: pncp_br, name: PNCP — Portal Nacional de Contratações Públicas (Brazil), kind: official, homepage: https://pncp.gov.br, access: api, home: BR, language: pt, tier: 1, class: government,
+     licence: "Brazilian public data (Lei de Acesso à Informação)", attribution: "Fonte: PNCP, Governo Federal do Brasil", terms_url: "https://www.gov.br/pncp/pt-br",
+     notes: "Official procurement records (public API, no key). Buyers: Comando do Exército, Marinha and Aeronáutica (by official CNPJ). Contracts and tenders of BRL 5 million or more (volume control; the threshold is documented, not a relevance rule). Original Portuguese text kept."}
+  - {key: secop_co, name: SECOP II — Colombia Compra Eficiente, kind: official, homepage: https://www.colombiacompra.gov.co, access: api, home: CO, language: es, tier: 1, class: government,
+     licence: "Colombia open data (datos.gov.co)", attribution: "Fuente: SECOP II, Colombia Compra Eficiente (datos.gov.co)", terms_url: "https://www.datos.gov.co",
+     notes: "Official electronic contracts (Socrata open data API, no key). Buyers in the publisher's own sector 'defensa', excluding the National Police, health and education bodies; contracts of COP 1 billion or more (volume control). Original Spanish text kept."}
+  - {key: canadabuys, name: CanadaBuys (Government of Canada), kind: official, homepage: https://canadabuys.canada.ca, access: link-only, home: CA,
+     notes: "Open-data CSVs exist but the site's robots.txt disallows automated access for generic agents (checked 2026-11-13), so GDI does not fetch it. Link-only."}
+  - {key: sipri_milex, name: SIPRI Military Expenditure Database, kind: analysis, homepage: https://www.sipri.org/databases/milex, access: api,
+     licence: "SIPRI terms: non-commercial use with attribution; commercial use must be licensed", attribution: "Source: SIPRI Military Expenditure Database",
+     notes: "Annual public Excel file of national military expenditure (open sources). Used for budget statistics only; weekly check."}
+
+  # ---------- regional coverage ----------
+  - {key: esd, name: European Security & Defence, kind: journalism, homepage: https://euro-sd.com, access: rss, region: EUROPE_NATO,
+     feeds: ["https://euro-sd.com/feed/"]}
+  - {key: idrw, name: IDRW (Indian Defence Research Wing), kind: journalism, homepage: https://idrw.org, access: rss, region: ASIA_PACIFIC,
+     feeds: ["https://idrw.org/feed/"]}
+  - {key: theprint_defence, name: ThePrint — Defence, kind: journalism, homepage: https://theprint.in/category/defence/, access: rss, region: ASIA_PACIFIC,
+     feeds: ["https://theprint.in/category/defence/feed/"]}
+  - {key: aspi, name: ASPI The Strategist, kind: analysis, homepage: https://www.aspistrategist.org.au, access: rss, region: ASIA_PACIFIC, filter: true,
+     feeds: ["https://www.aspistrategist.org.au/feed/"]}
+  - {key: thediplomat, name: The Diplomat, kind: journalism, homepage: https://thediplomat.com, access: rss, region: ASIA_PACIFIC, filter: true, images: true,
+     feeds: ["https://thediplomat.com/feed/"]}
+  - {key: asianmilitaryreview, name: Asian Military Review, kind: journalism, homepage: https://www.asianmilitaryreview.com, access: rss, region: ASIA_PACIFIC,
+     feeds: ["https://www.asianmilitaryreview.com/feed/"]}
+  - {key: defenceweb, name: defenceWeb, kind: journalism, homepage: https://www.defenceweb.co.za, access: rss, region: AFRICA, images: true,
+     feeds: ["https://www.defenceweb.co.za/feed/"]}
+  - {key: militaryafrica, name: Military Africa, kind: journalism, homepage: https://www.military.africa, access: rss, region: AFRICA,
+     feeds: ["https://www.military.africa/feed/"]}
+  - {key: zonamilitar, name: Zona Militar, kind: journalism, homepage: https://www.zona-militar.com, access: rss, region: LATIN_AMERICA, language: es, images: true,
+     notes: "Spanish-language. Country/domain rules include Spanish terms; summaries stay in the source language unless an AI summary is generated.",
+     feeds: ["https://www.zona-militar.com/feed/"]}
+
+  # ---------- evaluated, not fetched (documented in docs/SOURCES.md) ----------
+  - {key: govconwire, name: GovCon Wire, kind: journalism, homepage: https://www.govconwire.com, access: link-only, notes: "Feed returns 403 to automated clients (bot protection). Not bypassed."}
+  - {key: defenseaerospace, name: Defense-Aerospace.com, kind: journalism, homepage: https://www.defense-aerospace.com, access: link-only, notes: "Feed returns 403. Not bypassed."}
+  - {key: janes, name: Janes, kind: analysis, homepage: https://www.janes.com, access: link-only, notes: "Subscription service; robots.txt disallows the feed paths tried; no public RSS. Requires a licensed API agreement."}
+  - {key: shephard, name: Shephard Media, kind: journalism, homepage: https://www.shephardmedia.com, access: link-only, notes: "No public RSS feed found (404 on known paths); largely subscription content."}
+  - {key: armyrecognition, name: Army Recognition, kind: journalism, homepage: https://www.armyrecognition.com, access: link-only, notes: "No working RSS feed found (404)."}
+  - {key: nationaldefense, name: National Defense Magazine, kind: journalism, homepage: https://www.nationaldefensemagazine.org, access: link-only, notes: "RSS endpoint returns 200 with zero entries."}
+  - {key: flightglobal, name: FlightGlobal, kind: journalism, homepage: https://www.flightglobal.com, access: link-only, notes: "Feed returns 403; subscription publication."}
+  - {key: nato, name: NATO, kind: official, homepage: https://www.nato.int/cps/en/natohq/news.htm, access: link-only, home: null, notes: "Former RSS endpoints return 404; no current public feed found. Scraping the news page is not attempted."}
+  - {key: eda, name: European Defence Agency, kind: official, homepage: https://eda.europa.eu/news-and-events/news, access: link-only, notes: "No RSS endpoint found (404)."}
+  - {key: eu_defis, name: European Commission DG DEFIS, kind: official, homepage: https://defence-industry-space.ec.europa.eu, access: link-only, notes: "Feed returned 429 then 404."}
+  - {key: pib_defence, name: India PIB — Ministry of Defence, kind: official, homepage: https://www.pib.gov.in, access: link-only, home: IN, notes: "RSS returns 403 to automated clients."}
+  - {key: timesofisrael, name: The Times of Israel, kind: journalism, homepage: https://www.timesofisrael.com, access: link-only, notes: "robots.txt disallows the feed for generic agents."}
+  - {key: israeldefense, name: Israel Defense, kind: journalism, homepage: https://www.israeldefense.co.il, access: link-only, notes: "Feed returns 403."}
+  - {key: defenseworld, name: Defense World, kind: journalism, homepage: https://www.defenseworld.net, access: link-only,
+     notes: "Excluded on credibility grounds: the feed (250 items) is dominated by automated stock-holding notices ('Shares acquired by ...'), not defense reporting."}
+  - {key: defensepost, name: The Defense Post, kind: journalism, homepage: https://thedefensepost.com, access: link-only, notes: "Feed returns 200 with zero entries to automated clients."}
+
+  # ---------- Phase 5C-1: official defence ministries and agencies (probed 2026-11-16 with scripts/probe_ministries.py; robots.txt permits each feed) ----------
+  # Official announcements: kept as ordinary news items (status model applies only to procurement events). Headline, feed excerpt and link only.
+  - {key: uk_des, name: UK Defence Equipment & Support, kind: official, homepage: https://www.gov.uk/government/organisations/defence-equipment-and-support, access: rss, home: GB,
+     licence: "Open Government Licence v3.0", attribution: "Contains public sector information licensed under the Open Government Licence v3.0",
+     feeds: ["https://www.gov.uk/government/organisations/defence-equipment-and-support.atom"]}
+  - {key: uk_dstl, name: UK Defence Science and Technology Laboratory, kind: official, homepage: https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory, access: rss, home: GB,
+     licence: "Open Government Licence v3.0", attribution: "Contains public sector information licensed under the Open Government Licence v3.0",
+     feeds: ["https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory.atom"]}
+  - {key: uk_dio, name: UK Defence Infrastructure Organisation, kind: official, homepage: https://www.gov.uk/government/organisations/defence-infrastructure-organisation, access: rss, home: GB,
+     licence: "Open Government Licence v3.0", attribution: "Contains public sector information licensed under the Open Government Licence v3.0",
+     feeds: ["https://www.gov.uk/government/organisations/defence-infrastructure-organisation.atom"]}
+  - {key: br_defesa, name: Ministério da Defesa (Brazil), kind: official, homepage: https://www.gov.br/defesa/pt-br, access: rss, home: BR, language: pt,
+     notes: "Official news in Portuguese; original language preserved, English rendering added by the translation layer when enabled.",
+     feeds: ["https://www.gov.br/defesa/pt-br/centrais-de-conteudo/noticias/RSS"]}
+  - {key: sg_mindef, name: MINDEF Singapore, kind: official, homepage: https://www.mindef.gov.sg, access: rss, home: SG,
+     feeds: ["https://www.mindef.gov.sg/news-and-events/latest-releases/rss.xml"]}
+  - {key: ke_mod, name: Ministry of Defence (Kenya), kind: official, homepage: https://www.mod.go.ke, access: rss, home: KE,
+     feeds: ["https://www.mod.go.ke/feed/"]}
+  - {key: hu_honvedelem, name: Honvédelem.hu (Hungarian Defence Forces), kind: official, homepage: https://honvedelem.hu, access: rss, home: HU, language: hu,
+     notes: "Official Hungarian Ministry of Defence / Defence Forces news; Hungarian text preserved.",
+     feeds: ["https://honvedelem.hu/rss.xml"]}
+  - {key: id_kemhan, name: Kementerian Pertahanan (Indonesia), kind: official, homepage: https://www.kemhan.go.id, access: rss, home: ID, language: id,
+     notes: "Official Indonesian Ministry of Defence news in Bahasa Indonesia; original text preserved.",
+     feeds: ["https://www.kemhan.go.id/feed"]}
+  - {key: gh_mod, name: Ministry of Defence (Ghana), kind: official, homepage: https://www.mod.gov.gh, access: rss, home: GH,
+     feeds: ["https://www.mod.gov.gh/feed/"]}
+  - {key: ec_defensa, name: Ministerio de Defensa Nacional (Ecuador), kind: official, homepage: https://www.defensa.gob.ec, access: rss, home: EC, language: es,
+     notes: "Official Ecuadorian Ministry of Defence news in Spanish; original text preserved.",
+     feeds: ["https://www.defensa.gob.ec/feed/"]}
+
+  # ---------- Phase 5C-2b: official channels found by discovery probes (docs/SOURCES_5C2_PROBES.md). Original language kept; tier 2 = official announcement ----------
+  - {key: at_bmlv, name: Austrian Federal Ministry of Defence (BMLV), kind: official, homepage: https://www.bmlv.gv.at, access: rss, home: AT, language: de, tier: 2, cadence_h: 2,
+     feeds: ["https://www.bmlv.gv.at/misc/rss.php"], terms_url: "https://www.bmlv.gv.at/impressum.shtml"}
+  - {key: cl_defensa, name: Chilean Ministry of National Defence, kind: official, homepage: https://www.defensa.cl, access: rss, home: CL, language: es, tier: 2, cadence_h: 2,
+     feeds: ["https://www.defensa.cl/feed/index.html"]}
+  - {key: hr_morh, name: Croatian Ministry of Defence, kind: official, homepage: https://www.morh.hr, access: rss, home: HR, language: hr, tier: 2, cadence_h: 2,
+     feeds: ["https://www.morh.hr/feed/"]}
+  - {key: ug_updf, name: Uganda People's Defence Forces, kind: official, homepage: https://www.updf.go.ug, access: rss, home: UG, language: en, tier: 2, cadence_h: 2,
+     feeds: ["https://www.updf.go.ug/feed/"]}
+  - {key: be_defence, name: Belgian Defence (news, Dutch edition), kind: official, homepage: https://www.mil.be/nl/, access: sitemap, home: BE, language: nl, tier: 2, cadence_h: 6,
+     spec: {url: "https://www.mil.be/nl/sitemap.xml", url_include: "/nl/news/.+"}}
+  - {key: dk_fmi, name: Danish Defence Acquisition and Logistics Organisation (FMI), kind: official, homepage: https://www.fmi.dk, access: sitemap, home: DK, language: da, tier: 2, cadence_h: 6,
+     spec: {url: "https://www.fmi.dk/sitemap.xml", url_include: "/da/nyheder/.+"}}
+  - {key: nl_defensie, name: Netherlands Ministry of Defence (news), kind: official, homepage: https://www.defensie.nl, access: sitemap, home: NL, language: nl, tier: 2, cadence_h: 6,
+     spec: {url: "https://www.defensie.nl/sitemap.xml", url_include: "/nieuws/.+"}}
+  - {key: sa_gami, name: Saudi General Authority for Military Industries (news, Arabic), kind: official, homepage: https://www.gami.gov.sa, access: sitemap, home: SA, language: ar, tier: 2, cadence_h: 6,
+     disabled: true, notes: "Arabic is a wave-2 language: registered but inactive until the language evaluation passes (Phase 5C-2e).",
+     spec: {url: "https://www.gami.gov.sa/ar/sitemap.xml", url_include: "/ar/news/.+"}}
+
+  # ---------- Phase 5C-2c: announcement list page (selector spec) and company newsrooms (sitemaps). Company announcements are class "company": evidence capped at `announced`. ----------
+  - {key: pl_mon, name: Polish Ministry of National Defence (gov.pl), kind: official, homepage: https://www.gov.pl/web/obrona-narodowa, access: html-list, home: PL, language: pl, tier: 2, cadence_h: 2,
+     terms_url: "https://www.gov.pl/web/gov/polityka-prywatnosci",
+     notes: "Ministry home page news block (server-rendered list, robots.txt permits). Latest items only; no article text is fetched.",
+     spec: {url: "https://www.gov.pl/web/obrona-narodowa", item: "section.art-prev li", link: ".title a", title: ".title a", date: ".date", date_formats: ["%d.%m.%Y"], url_prefix: "https://www.gov.pl/"}}
+  - {key: co_embraer, name: Embraer (media centre), kind: company, homepage: https://embraer.com/global/en/news, access: sitemap, home: BR, language: en, tier: 3, class: company, cadence_h: 6, filter: true,
+     spec: {url: "https://embraer.com/sitemap.xml", url_include: "/media-center/.+"}}
+  - {key: co_ruag, name: RUAG (news, German), kind: company, homepage: https://www.ruag.ch/de/news, access: sitemap, home: CH, language: de, tier: 3, class: company, cadence_h: 6,
+     spec: {url: "https://www.ruag.ch/sitemap.xml", url_include: "/de/news/.+"}}
+  - {key: co_elbit, name: Elbit Systems (news), kind: company, homepage: https://elbitsystems.com/news/, access: sitemap, home: IL, language: en, tier: 3, class: company, cadence_h: 6,
+     spec: {url: "https://elbitsystems.com/sitemap.xml", url_include: "/news/.+"}}
+  - {key: co_kongsberg, name: Kongsberg (newsroom), kind: company, homepage: https://www.kongsberg.com/newsroom/, access: sitemap, home: "NO", language: en, tier: 3, class: company, cadence_h: 6,
+     spec: {url: "https://www.kongsberg.com/kogmap.xml", url_include: "/news/.+"}}
+  - {key: co_naval_group, name: Naval Group (actualités, French), kind: company, homepage: https://www.naval-group.com/fr/actualites, access: sitemap, home: FR, language: fr, tier: 3, class: company, cadence_h: 6,
+     spec: {url: "https://www.naval-group.com/sitemap.xml", url_include: "/fr/actualites/.+"}}
+  - {key: co_roketsan, name: Roketsan (haberler, Turkish), kind: company, homepage: https://roketsan.com.tr/haberler, access: sitemap, home: TR, language: tr, tier: 3, class: company, cadence_h: 6,
+     spec: {url: "https://roketsan.com.tr/sitemap.xml", url_include: "/haberler/.+"}}
+  - {key: co_saab, name: Saab (newsroom), kind: company, homepage: https://www.saab.com/newsroom, access: sitemap, home: SE, language: en, tier: 3, class: company, cadence_h: 6,
+     spec: {url: "https://www.saab.com/sitemap.xml", url_include: "/newsroom/.+"}}
+  - {key: co_rheinmetall, name: Rheinmetall (media, German), kind: company, homepage: https://www.rheinmetall.com/de/media, access: sitemap, home: DE, language: de, tier: 3, class: company, cadence_h: 6,
+     spec: {url: "https://www.rheinmetall.com/sitemap.site_1.xml", url_include: "/de/media/.+"}}
+  - {key: co_airbus, name: Airbus (newsroom), kind: company, homepage: https://www.airbus.com/en/newsroom, access: sitemap, language: en, tier: 3, class: company, cadence_h: 6, filter: true,
+     notes: "Multinational: no single home country. General-interest filter on: most Airbus news is civil aviation.", spec: {url: "https://www.airbus.com/sitemap.xml?page=1", url_include: "/en/newsroom/.+"}}
+
+  # ---------- Phase 5C-2d: regional and multilingual defence press (headline + snippet + link only; tier 4). Original language kept; language detected per item. ----------
+  - {key: analisidifesa, name: Analisi Difesa (Italy), kind: journalism, homepage: https://www.analisidifesa.it, access: rss, spec: {pub_country: IT}, region: EUROPE_NATO, language: it, tier: 4, cadence_h: 3,
+     feeds: ["https://www.analisidifesa.it/feed/"]}
+  - {key: hartpunkt, name: hartpunkt (Germany), kind: journalism, homepage: https://www.hartpunkt.de, access: rss, spec: {pub_country: DE}, region: EUROPE_NATO, language: de, tier: 4, cadence_h: 3,
+     feeds: ["https://www.hartpunkt.de/feed/"]}
+  - {key: infodefensa, name: Infodefensa (Spain), kind: journalism, homepage: https://www.infodefensa.com, access: rss, spec: {pub_country: ES}, region: EUROPE_NATO, language: es, tier: 4, cadence_h: 3,
+     feeds: ["https://www.infodefensa.com/feed/all"]}
+  - {key: opex360, name: Zone Militaire OPEX360 (France), kind: journalism, homepage: https://www.opex360.com, access: rss, spec: {pub_country: FR}, region: EUROPE_NATO, language: fr, tier: 4, cadence_h: 3,
+     feeds: ["https://www.opex360.com/feed/"]}
+  - {key: savunmasanayist, name: Savunma Sanayist (Turkey), kind: journalism, homepage: https://www.savunmasanayist.com, access: rss, spec: {pub_country: TR}, region: MIDDLE_EAST, language: tr, tier: 4, cadence_h: 3,
+     feeds: ["https://www.savunmasanayist.com/feed/"]}
+  - {key: defenceturkey, name: Defence Turkey, kind: journalism, homepage: https://defenceturkey.com, access: rss, spec: {pub_country: TR}, region: MIDDLE_EAST, language: en, tier: 4, cadence_h: 3,
+     feeds: ["https://defenceturkey.com/rss.xml"]}
+  - {key: eurasiantimes, name: Eurasian Times, kind: journalism, homepage: https://www.eurasiantimes.com, access: rss, region: ASIA_PACIFIC, language: en, tier: 4, cadence_h: 3, filter: true,
+     notes: "General-interest geopolitics outlet with a defence focus; the defence-relevance filter is on.", feeds: ["https://www.eurasiantimes.com/feed/"]}
+  - {key: defencestar, name: DefenceStar (India), kind: journalism, homepage: https://www.defencestar.in, access: rss, spec: {pub_country: IN}, region: ASIA_PACIFIC, language: en, tier: 4, cadence_h: 3,
+     feeds: ["https://www.defencestar.in/feed/"]}
+  - {key: kyivindependent, name: The Kyiv Independent, kind: journalism, homepage: https://kyivindependent.com, access: rss, spec: {pub_country: UA}, region: EUROPE_NATO, language: en, tier: 4, cadence_h: 3, filter: true,
+     notes: "General news outlet: only items matching the defence-relevance rule are kept.", feeds: ["https://kyivindependent.com/news-archive/rss/"]}
+

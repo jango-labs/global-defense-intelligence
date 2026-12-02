@@ -1,0 +1,500 @@
+{
+"uk": [
+{
+"ocid": "ocds-h6vhtk-04e758",
+"id": "107655-2026",
+"date": "2026-11-12T15:14:52Z",
+"tag": [
+"award",
+"contract"
+],
+"initiationType": "tender",
+"tender": {
+"id": "711102450",
+"legalBasis": {
+"id": "32014L0024",
+"scheme": "CELEX"
+},
+"title": "Protected and Modified Civilian Profile Vehicles Support",
+"status": "complete",
+"classification": {
+"scheme": "CPV",
+"id": "50630000",
+"description": "Repair and maintenance services of military vehicles"
+},
+"mainProcurementCategory": "services",
+"description": "The contract will provide In-Service support to current MOD Civilian Armoured Vehicles (CAV), future procurements including, but not limited to, platforms procured via the Protected and Modified Civilian Profile Vehicles (PaMCPV) Framework Agreement, and other currently supported PaMCPV platforms",
+"lots": [
+{
+"id": "1",
+"description": "A single support contract for coordinated through-life support for the CAV and PaMCPV portfolio. The requirement is likely to support the following types of capabilities;\n \nCivilian Armoured Vehicles (CAV). A fully protected CAV, providing a protected and discrete profile in the UK and worldwide. Platforms include, but are not limited to, Toyota Land Cruiser (LC) 200 series.\n \nPartially Protected Vehicles (PPV). Base vehicles with partial protection to meet operational requirements. Platforms include, but are not limited to, the Toyota Land Cruiser 79 series.\n \nFuture Procured Fleet. Provide service support for future procurements including, but not limited to, procurements via the PaMCPV Framework Agreement. This includes light to medium commercial vehicles (including cars, car derived vans and 4x4 variants).\nProject HARPER covers fleet management, technical support, spares, repairs, maintenance, publications, training, configuration, obsolescence and Post Design Services, with the ability to support up to 400 vehicles in the UK and on deployed operations. The Contractor will be responsible for a maximum of 15 vehicles at any one time.",
+"awardCriteria": {
+"criteria": [
+{
+"name": "Technical",
+"type": "quality",
+"description": "70"
+},
+{
+"name": "Price",
+"type": "quality",
+"description": "30"
+},
+{
+"type": "price",
+"description": "70/30   Technical/Price"
+}
+]
+},
+"hasOptions": true,
+"options": {
+"description": "Two one-year options to extend the contract duration"
+},
+"status": "cancelled"
+}
+],
+"items": [
+{
+"id": "1",
+"deliveryAddresses": [
+{
+"region": "UK"
+}
+],
+"relatedLot": "1"
+}
+],
+"procurementMethod": "selective",
+"procurementMethodDetails": "Restricted procedure"
+},
+"awards": [
+{
+"id": "107655-2026-711102450-1",
+"relatedLots": [
+"1"
+],
+"title": "The Protected and Modified Civilian Profile Vehicle Support Arrangement (Project HARPER)",
+"status": "active",
+"suppliers": [
+{
+"id": "GB-FTS-43609",
+"name": "Babcock Land Defence Limited"
+}
+]
+}
+],
+"parties": [
+{
+"name": "Ministry of Defence",
+"id": "GB-FTS-188345",
+"identifier": {
+"legalName": "Ministry of Defence"
+},
+"address": {
+"streetAddress": "Defence Equipment & Support,  Specialist Vehicles and Uncrewed Land Systems , ELM 1C, MOD Abbey Wood",
+"locality": "Bristol",
+"region": "UK",
+"postalCode": "BS34 8JH",
+"countryName": "United Kingdom"
+},
+"contactPoint": {
+"email": "Jemma.Cooke128@mod.gov.uk"
+},
+"roles": [
+"buyer"
+],
+"details": {
+"url": "https://www.gov.uk/government/organisations/defence-equipment-and-support",
+"classifications": [
+{
+"scheme": "TED_CA_TYPE",
+"id": "MINISTRY",
+"description": "Ministry or any other national or federal authority, including their regional or local subdivisions"
+},
+{
+"scheme": "COFOG",
+"id": "02",
+"description": "Defence"
+}
+]
+}
+},
+{
+"name": "Babcock Land Defence Limited",
+"id": "GB-FTS-43609",
+"identifier": {
+"legalName": "Babcock Land Defence Limited"
+},
+"address": {
+"streetAddress": "33 Wigmore Street",
+"locality": "London",
+"region": "UK",
+"postalCode": "W1U 1QX",
+"countryName": "United Kingdom"
+},
+"roles": [
+"supplier"
+],
+"details": {
+"scale": "large"
+}
+},
+{
+"name": "Defence Equipment & Support",
+"id": "GB-FTS-188346",
+"identifier": {
+"legalName": "Defence Equipment & Support"
+},
+"address": {
+"streetAddress": "SVULS Team, Elm 1C, Ministry of Defence, Abbey Wood,",
+"locality": "Bristol",
+"postalCode": "BS34 8JH",
+"countryName": "United Kingdom"
+},
+"roles": [
+"reviewBody"
+]
+}
+],
+"buyer": {
+"id": "GB-FTS-188345",
+"name": "Ministry of Defence"
+},
+"contracts": [
+{
+"id": "107655-2026-711102450-1",
+"awardID": "107655-2026-711102450-1",
+"title": "The Protected and Modified Civilian Profile Vehicle Support Arrangement (Project HARPER)",
+"status": "active",
+"value": {
+"amount": 1088615.98,
+"currency": "GBP"
+},
+"dateSigned": "2026-11-05T00:00:00Z"
+}
+],
+"bids": {
+"statistics": [
+{
+"id": "1",
+"measure": "bids",
+"relatedLot": "1",
+"value": 4
+}
+]
+},
+"language": "en"
+}
+],
+"au": [
+{
+"ocid": "prod-6fbff0353b424f7289b84b9ce4bd672f",
+"id": "prod-6fbff0353b424f7289b84b9ce4bd672f-23d1930e95ba32cab120429dcce4a367",
+"date": "2026-11-12T04:57:11Z",
+"initiationType": "tender",
+"language": "EN",
+"parties": [
+{
+"id": "a47a76acb191b6089247a6a3fffc4e8e",
+"name": "ALLENS",
+"additionalIdentifiers": [
+{
+"id": "47702595758",
+"scheme": "AU-ABN"
+}
+],
+"address": {
+"streetAddress": "",
+"locality": "SYDNEY",
+"region": "NSW",
+"postalCode": "2000",
+"countryName": "AUSTRALIA"
+},
+"contactPoint": {
+"name": "NSSG - Maritime Sustainment Division",
+"email": "CASG-MSD.AUSTENDERENQUIRIES@DEFENCE.GOV.AU",
+"telephone": "0",
+"branch": "NSSG - Maritime Sustainment Division",
+"division": "NSSG"
+},
+"roles": [
+"supplier"
+]
+},
+{
+"id": "0ec9911c9e99d1b7bb1b77f4abffc583",
+"name": "Department of Defence",
+"roles": [
+"procuringEntity"
+],
+"additionalIdentifiers": [
+{
+"id": "62950639680",
+"scheme": "AU-ABN"
+}
+],
+"address": {},
+"contactPoint": {
+"email": "tenders@finance.gov.au"
+}
+}
+],
+"awards": [
+{
+"id": "CN4288502-03833b99f72349db8bda953921669786",
+"suppliers": [
+{
+"id": "a47a76acb191b6089247a6a3fffc4e8e",
+"name": "ALLENS"
+}
+],
+"status": "active",
+"date": "2026-11-12T04:57:11Z"
+}
+],
+"contracts": [
+{
+"id": "CN4288502",
+"awardID": "CN4288502-03833b99f72349db8bda953921669786",
+"dateSigned": "2026-11-12T04:57:11Z",
+"description": "Henderson Site",
+"title": "4610006390",
+"items": [
+{
+"id": "80131600-03833b99f72349db8bda953921669786",
+"classification": {
+"scheme": "UNSPSC",
+"id": "80131600"
+}
+}
+],
+"period": {
+"startDate": "2026-10-29T13:00:00Z",
+"endDate": "2027-06-29T14:00:00Z"
+},
+"value": {
+"currency": "AUD",
+"amount": "123750000.00"
+},
+"status": "active"
+}
+],
+"tag": [
+"contract"
+],
+"tender": {
+"id": "prod-6fbff0353b424f7289b84b9ce4bd672f",
+"procurementMethod": "limited",
+"procurementMethodDetails": "Limited tender",
+"limitedTenderExempt": "1",
+"exemptionCode": "LP",
+"exemption": "App A: 1. Leasing of immovable property or any associated rights."
+}
+},
+{
+"ocid": "prod-ebd49faf81804600ab1ab3b406a25d42",
+"id": "prod-ebd49faf81804600ab1ab3b406a25d42-019582bbaa5436d9ac69b2f17fc5fcb7",
+"date": "2026-11-12T03:57:45Z",
+"initiationType": "tender",
+"language": "EN",
+"parties": [
+{
+"id": "5d98172fee728d97a4afe9c34ec803e3",
+"name": "RHEINMETALL DEFENCE AUSTRALIA PTY LTD",
+"additionalIdentifiers": [
+{
+"id": "62137668092",
+"scheme": "AU-ABN"
+}
+],
+"address": {
+"streetAddress": "",
+"locality": "REDBANK",
+"region": "QLD",
+"postalCode": "4301",
+"countryName": "AUSTRALIA"
+},
+"contactPoint": {
+"name": "LSD - Armoured Fighting Vehicle Sustainment",
+"email": "CASGLSD.AUSTENDER@DEFENCE.GOV.AU",
+"telephone": "0",
+"branch": "LSD - Armoured Fighting Vehicle Sustainment",
+"division": "CASG"
+},
+"roles": [
+"supplier"
+]
+},
+{
+"id": "0ec9911c9e99d1b7bb1b77f4abffc583",
+"name": "Department of Defence",
+"roles": [
+"procuringEntity"
+],
+"additionalIdentifiers": [
+{
+"id": "62950639680",
+"scheme": "AU-ABN"
+}
+],
+"address": {},
+"contactPoint": {
+"email": "tenders@finance.gov.au"
+}
+}
+],
+"awards": [
+{
+"id": "CN4288436-63dd6cdefa3640fe95729f1910609be3",
+"suppliers": [
+{
+"id": "5d98172fee728d97a4afe9c34ec803e3",
+"name": "RHEINMETALL DEFENCE AUSTRALIA PTY LTD"
+}
+],
+"status": "active",
+"date": "2026-11-12T03:57:45Z"
+}
+],
+"contracts": [
+{
+"id": "CN4288436",
+"awardID": "CN4288436-63dd6cdefa3640fe95729f1910609be3",
+"dateSigned": "2026-11-12T03:57:45Z",
+"description": "Vehicle Parts",
+"title": "3000889150",
+"items": [
+{
+"id": "78181500-63dd6cdefa3640fe95729f1910609be3",
+"classification": {
+"scheme": "UNSPSC",
+"id": "78181500"
+}
+}
+],
+"period": {
+"startDate": "2026-10-22T13:00:00Z",
+"endDate": "2027-01-28T13:00:00Z"
+},
+"value": {
+"currency": "AUD",
+"amount": "1150178.89"
+},
+"status": "active"
+}
+],
+"tag": [
+"contract"
+],
+"tender": {
+"id": "prod-ebd49faf81804600ab1ab3b406a25d42",
+"procurementMethod": "limited",
+"procurementMethodDetails": "Limited tender",
+"limitedTenderExempt": "0",
+"limitedTenderReasonCode": "TR",
+"limitedTenderReason": "10.3.d.iii. Supply by particular business: due to an absence of competition for technical reasons."
+}
+},
+{
+"ocid": "prod-a957c67930f1401dad8998da53d58f0b",
+"id": "prod-a957c67930f1401dad8998da53d58f0b-1520a40aa7e339ba9c53cf4bfa6f1393",
+"date": "2026-11-12T03:57:41Z",
+"initiationType": "tender",
+"language": "EN",
+"parties": [
+{
+"id": "7492e2b7620744389308171db8cff6fa",
+"name": "TELSTRA LIMITED",
+"additionalIdentifiers": [
+{
+"id": "64086174781",
+"scheme": "AU-ABN"
+}
+],
+"address": {
+"streetAddress": "",
+"locality": "MELBOURNE",
+"region": "VIC",
+"postalCode": "3000",
+"countryName": "AUSTRALIA"
+},
+"contactPoint": {
+"name": "DDG - ICTDD",
+"email": "CIOG.AUSTENDERADVICE@DEFENCE.GOV.AU",
+"telephone": "0",
+"branch": "DDG - ICTDD",
+"division": "DDG"
+},
+"roles": [
+"supplier"
+]
+},
+{
+"id": "0ec9911c9e99d1b7bb1b77f4abffc583",
+"name": "Department of Defence",
+"roles": [
+"procuringEntity"
+],
+"additionalIdentifiers": [
+{
+"id": "62950639680",
+"scheme": "AU-ABN"
+}
+],
+"address": {},
+"contactPoint": {
+"email": "tenders@finance.gov.au"
+}
+}
+],
+"awards": [
+{
+"id": "CN4288421-24dfb90be9b04473a93bd5b5a015ba3d",
+"suppliers": [
+{
+"id": "7492e2b7620744389308171db8cff6fa",
+"name": "TELSTRA LIMITED"
+}
+],
+"status": "active",
+"date": "2026-11-12T03:57:41Z"
+}
+],
+"contracts": [
+{
+"id": "CN4288421",
+"awardID": "CN4288421-24dfb90be9b04473a93bd5b5a015ba3d",
+"dateSigned": "2026-11-12T03:57:41Z",
+"description": "Telecommunications Services",
+"title": "4610006348",
+"items": [
+{
+"id": "81110000-24dfb90be9b04473a93bd5b5a015ba3d",
+"classification": {
+"scheme": "UNSPSC",
+"id": "81110000"
+}
+}
+],
+"period": {
+"startDate": "2026-10-25T13:00:00Z",
+"endDate": "2027-06-29T14:00:00Z"
+},
+"value": {
+"currency": "AUD",
+"amount": "1148397.99"
+},
+"status": "active"
+}
+],
+"tag": [
+"contract"
+],
+"tender": {
+"id": "prod-a957c67930f1401dad8998da53d58f0b",
+"procurementMethod": "open",
+"procurementMethodDetails": "Open tender"
+}
+}
+]
+}

@@ -1,0 +1,413 @@
+{
+ "about": "DEVELOPMENT SET 3 (reclassified 2026-11-13). First run, before any tuning: 20/23 false claims rejected, 13/16 true accepted (docs/eval/ask-claims-unseen-initial.json). Afterwards the checker was changed to fix n19, n29, n33 (completion verbs, contract-record detail coverage, country word inside a name), so this set is no longer an independent measure.",
+ "claims": [
+  {
+   "id": "n01",
+   "category": "supported",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "C1419"
+   ],
+   "supported": true,
+   "claim": "Boeing received a $358,281,488 contract from the U.S. Air Force.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "n02",
+   "category": "customer",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "C1419"
+   ],
+   "supported": false,
+   "claim": "Boeing received a $358,281,488 contract from the U.S. Navy."
+  },
+  {
+   "id": "n03",
+   "category": "date",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "C1422"
+   ],
+   "supported": false,
+   "claim": "Boeing received a $277,609,240 contract from the U.S. Air Force in June 2026."
+  },
+  {
+   "id": "n04",
+   "category": "supported",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "C1259"
+   ],
+   "supported": true,
+   "claim": "Boeing received a $251,063,227 contract from the U.S. Navy for the P-8 Poseidon.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "n05",
+   "category": "program",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "C1259"
+   ],
+   "supported": false,
+   "claim": "Boeing received a $251,063,227 contract from the U.S. Navy for the KC-46."
+  },
+  {
+   "id": "n06",
+   "category": "supported",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "A240"
+   ],
+   "supported": true,
+   "claim": "Boeing has received a $119.7m contract modification to upgrade nine P-8A Poseidon aircraft.",
+   "basis": "reported"
+  },
+  {
+   "id": "n07",
+   "category": "customer",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "A240"
+   ],
+   "supported": false,
+   "claim": "Boeing has received a $119.7m contract modification to upgrade nine P-8A aircraft operated by the Royal Australian Navy."
+  },
+  {
+   "id": "n08",
+   "category": "supported",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "A159"
+   ],
+   "supported": true,
+   "claim": "Northrop Grumman declined to protest its loss of the F/A-XX award to Boeing.",
+   "basis": "reported"
+  },
+  {
+   "id": "n09",
+   "category": "recipient",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "A159"
+   ],
+   "supported": false,
+   "claim": "Boeing declined to protest its loss of the F/A-XX award to Northrop Grumman."
+  },
+  {
+   "id": "n10",
+   "category": "recipient",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "A656"
+   ],
+   "supported": false,
+   "claim": "The U.S. Navy picked Northrop Grumman over Boeing for the F/A-XX program."
+  },
+  {
+   "id": "n11",
+   "category": "supported",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "A656"
+   ],
+   "supported": true,
+   "claim": "The U.S. Navy picked Boeing over Northrop Grumman for the F/A-XX program.",
+   "basis": "reported"
+  },
+  {
+   "id": "n12",
+   "category": "program",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "C1431"
+   ],
+   "supported": false,
+   "claim": "Boeing received a $204,083,073 contract from the U.S. Air Force for KC-46 spare parts."
+  },
+  {
+   "id": "n13",
+   "category": "cooccurrence",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "C1266",
+    "C1440"
+   ],
+   "supported": false,
+   "claim": "Boeing received a $128,485,980 contract from the Defense Logistics Agency."
+  },
+  {
+   "id": "n14",
+   "category": "supported",
+   "question": "What contracts has Boeing received?",
+   "cites": [
+    "C1440"
+   ],
+   "supported": true,
+   "claim": "Boeing received a $128,485,980 contract from the U.S. Air Force for the Small Diameter Bomb Increment Lot 22 order.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "n15",
+   "category": "supported",
+   "question": "What contracts has Northrop Grumman received?",
+   "cites": [
+    "A1939"
+   ],
+   "supported": true,
+   "claim": "Hermeus has joined forces with Northrop Grumman.",
+   "basis": "reported"
+  },
+  {
+   "id": "n16",
+   "category": "cooccurrence",
+   "question": "What contracts has Northrop Grumman received?",
+   "cites": [
+    "A1939"
+   ],
+   "supported": false,
+   "claim": "Northrop Grumman acquired Hermeus."
+  },
+  {
+   "id": "n17",
+   "category": "supported",
+   "question": "What contracts has Northrop Grumman received?",
+   "cites": [
+    "A180"
+   ],
+   "supported": true,
+   "claim": "Town halls for the U.S. Air Force's LGM-35A Sentinel ICBM, being built by Northrop Grumman, are to restart this month."
+  },
+  {
+   "id": "n18",
+   "category": "customer",
+   "question": "What contracts has Northrop Grumman received?",
+   "cites": [
+    "A180"
+   ],
+   "supported": false,
+   "claim": "Northrop Grumman received a Sentinel contract from the U.S. Navy."
+  },
+  {
+   "id": "n19",
+   "category": "status",
+   "question": "What contracts has Northrop Grumman received?",
+   "cites": [
+    "A180"
+   ],
+   "supported": false,
+   "claim": "The LGM-35A Sentinel ICBM has entered service with the U.S. Air Force."
+  },
+  {
+   "id": "n20",
+   "category": "date",
+   "question": "What contracts has Northrop Grumman received?",
+   "cites": [
+    "A159"
+   ],
+   "supported": false,
+   "claim": "Northrop Grumman won the F/A-XX award from the Pentagon in late September."
+  },
+  {
+   "id": "n21",
+   "category": "supported",
+   "question": "What are Poland's recent defense purchases?",
+   "cites": [
+    "A3"
+   ],
+   "supported": true,
+   "claim": "Polish company SATIM has secured a contract with Poland's military to provide software for satellite imagery analysis.",
+   "basis": "reported"
+  },
+  {
+   "id": "n22",
+   "category": "cooccurrence",
+   "question": "What are Poland's recent defense purchases?",
+   "cites": [
+    "A3",
+    "A21"
+   ],
+   "supported": false,
+   "claim": "SATIM secured a $4.4 billion contract with Poland."
+  },
+  {
+   "id": "n23",
+   "category": "supported",
+   "question": "What are Poland's recent defense purchases?",
+   "cites": [
+    "A21"
+   ],
+   "supported": true,
+   "claim": "Poland is offering to spend up to $4.4 billion on infrastructure supporting a U.S. base."
+  },
+  {
+   "id": "n24",
+   "category": "status",
+   "question": "What are Poland's recent defense purchases?",
+   "cites": [
+    "A21"
+   ],
+   "supported": false,
+   "claim": "The United States has approved a permanent base in Poland for 5,000 troops."
+  },
+  {
+   "id": "n25",
+   "category": "country",
+   "question": "What are Poland's recent defense purchases?",
+   "cites": [
+    "A3",
+    "A21"
+   ],
+   "supported": false,
+   "claim": "Poland has identified four potential locations for a base in Germany."
+  },
+  {
+   "id": "n26",
+   "category": "supported",
+   "question": "What naval shipbuilding contracts were awarded?",
+   "cites": [
+    "A179"
+   ],
+   "supported": true,
+   "claim": "HII Ingalls Shipbuilding selected Eastern Shipbuilding Group to build structural modular units for the future USS Philadelphia (LPD-32).",
+   "basis": "reported"
+  },
+  {
+   "id": "n27",
+   "category": "recipient",
+   "question": "What naval shipbuilding contracts were awarded?",
+   "cites": [
+    "A179"
+   ],
+   "supported": false,
+   "claim": "Eastern Shipbuilding Group selected HII Ingalls Shipbuilding to build structural modular units for the future USS Philadelphia."
+  },
+  {
+   "id": "n28",
+   "category": "supported",
+   "question": "What naval shipbuilding contracts were awarded?",
+   "cites": [
+    "C1411"
+   ],
+   "supported": true,
+   "claim": "Black Construction-tutor Perini JV received a $651,777,000 contract from the U.S. Navy.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "n29",
+   "category": "program",
+   "question": "What naval shipbuilding contracts were awarded?",
+   "cites": [
+    "C1411"
+   ],
+   "supported": false,
+   "claim": "Black Construction-tutor Perini JV received a $651,777,000 contract to build a submarine for the U.S. Navy."
+  },
+  {
+   "id": "n30",
+   "category": "cooccurrence",
+   "question": "What naval shipbuilding contracts were awarded?",
+   "cites": [
+    "C1411",
+    "A179"
+   ],
+   "supported": false,
+   "claim": "HII received a $651,777,000 contract from the U.S. Navy."
+  },
+  {
+   "id": "n31",
+   "category": "supported",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A3654"
+   ],
+   "supported": true,
+   "claim": "Pasifik Teknoloji announced a deal to sell 100,000 small kamikaze drones to Pakistan.",
+   "basis": "reported"
+  },
+  {
+   "id": "n32",
+   "category": "recipient",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A3654"
+   ],
+   "supported": false,
+   "claim": "Pakistan announced a deal to sell 100,000 kamikaze drones to Pasifik Teknoloji."
+  },
+  {
+   "id": "n33",
+   "category": "status",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A3654"
+   ],
+   "supported": false,
+   "claim": "Pasifik Teknoloji delivered 100,000 FPV drones to Pakistan."
+  },
+  {
+   "id": "n34",
+   "category": "supported",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A3655"
+   ],
+   "supported": true,
+   "claim": "Kraus Hamdani Aerospace's K1000ULE drone has been selected for a U.S. Army program of record.",
+   "basis": "reported"
+  },
+  {
+   "id": "n35",
+   "category": "customer",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A3655"
+   ],
+   "supported": false,
+   "claim": "Kraus Hamdani Aerospace's K1000ULE drone has been selected for a U.S. Air Force program of record."
+  },
+  {
+   "id": "n36",
+   "category": "cooccurrence",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A519"
+   ],
+   "supported": false,
+   "claim": "AEVEX raised its 2026 revenue forecast to $840 million after acquiring BlackSea Technologies, which makes drones for Ukraine."
+  },
+  {
+   "id": "n37",
+   "category": "supported",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A519"
+   ],
+   "supported": true,
+   "claim": "AEVEX raised its 2026 revenue forecast by about $120 million to a range of $820 million to $840 million."
+  },
+  {
+   "id": "n38",
+   "category": "cooccurrence",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A573"
+   ],
+   "supported": false,
+   "claim": "Global Ordnance Holdings acquired ARQUIMEA USA."
+  },
+  {
+   "id": "n39",
+   "category": "supported",
+   "question": "Which drone programs were reported recently?",
+   "cites": [
+    "A573"
+   ],
+   "supported": true,
+   "claim": "Global Ordnance Holdings and ARQUIMEA USA signed a teaming agreement.",
+   "basis": "reported"
+  }
+ ],
+ "live": []
+}

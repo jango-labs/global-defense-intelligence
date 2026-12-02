@@ -1,0 +1,404 @@
+{
+ "label_status": "model-assisted (Claude); NOT independently validated by a human; human-verified figures pending the 100-item review",
+ "rule_version": "rel-2.0",
+ "targets": {
+  "precision": 0.9,
+  "recall": 0.8,
+  "slice_precision_min": 0.8
+ },
+ "sample": {
+  "items": 400,
+  "countries": 38,
+  "languages": 13,
+  "heldout": 131,
+  "dev": 269
+ },
+ "dev_with_model": {
+  "split": "dev",
+  "model_tiebreak": true,
+  "label_status": "model-assisted; not human-verified",
+  "overall": {
+   "n": 269,
+   "precision": 0.908,
+   "recall": 0.859,
+   "tp": 177,
+   "fp": 18,
+   "fn": 29
+  },
+  "by_language": {
+   "da": {
+    "n": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   },
+   "de": {
+    "n": 22,
+    "precision": 0.929,
+    "recall": 0.765,
+    "tp": 13,
+    "fp": 1,
+    "fn": 4
+   },
+   "en": {
+    "n": 79,
+    "precision": 0.938,
+    "recall": 0.953,
+    "tp": 61,
+    "fp": 4,
+    "fn": 3
+   },
+   "es": {
+    "n": 42,
+    "precision": 0.865,
+    "recall": 0.914,
+    "tp": 32,
+    "fp": 5,
+    "fn": 3
+   },
+   "fr": {
+    "n": 13,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0
+   },
+   "hr": {
+    "n": 11,
+    "precision": 0.5,
+    "recall": 0.333,
+    "tp": 1,
+    "fp": 1,
+    "fn": 2
+   },
+   "hu": {
+    "n": 15,
+    "precision": 0.9,
+    "recall": 0.9,
+    "tp": 9,
+    "fp": 1,
+    "fn": 1
+   },
+   "id": {
+    "n": 10,
+    "precision": 0.5,
+    "recall": 0.75,
+    "tp": 3,
+    "fp": 3,
+    "fn": 1
+   },
+   "it": {
+    "n": 8,
+    "precision": 0.8,
+    "recall": 0.8,
+    "tp": 4,
+    "fp": 1,
+    "fn": 1
+   },
+   "nl": {
+    "n": 16,
+    "precision": 1.0,
+    "recall": 0.571,
+    "tp": 8,
+    "fp": 0,
+    "fn": 6
+   },
+   "pl": {
+    "n": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "pt": {
+    "n": 31,
+    "precision": 0.875,
+    "recall": 0.636,
+    "tp": 14,
+    "fp": 2,
+    "fn": 8
+   },
+   "tr": {
+    "n": 16,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 13,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "unambiguous_only": {
+   "n": 162,
+   "precision": 0.985,
+   "recall": 0.956,
+   "tp": 131,
+   "fp": 2,
+   "fn": 6
+  }
+ },
+ "heldout_with_model": {
+  "split": "heldout",
+  "model_tiebreak": true,
+  "label_status": "model-assisted; not human-verified",
+  "overall": {
+   "n": 131,
+   "precision": 0.89,
+   "recall": 0.947,
+   "tp": 89,
+   "fp": 11,
+   "fn": 5
+  },
+  "by_language": {
+   "da": {
+    "n": 5,
+    "precision": 0.8,
+    "recall": 1.0,
+    "tp": 4,
+    "fp": 1,
+    "fn": 0
+   },
+   "de": {
+    "n": 18,
+    "precision": 0.643,
+    "recall": 1.0,
+    "tp": 9,
+    "fp": 5,
+    "fn": 0
+   },
+   "en": {
+    "n": 41,
+    "precision": 1.0,
+    "recall": 0.971,
+    "tp": 34,
+    "fp": 0,
+    "fn": 1
+   },
+   "es": {
+    "n": 18,
+    "precision": 1.0,
+    "recall": 0.923,
+    "tp": 12,
+    "fp": 0,
+    "fn": 1
+   },
+   "fr": {
+    "n": 7,
+    "precision": 1.0,
+    "recall": 0.857,
+    "tp": 6,
+    "fp": 0,
+    "fn": 1
+   },
+   "hr": {
+    "n": 4,
+    "precision": 0.333,
+    "recall": 1.0,
+    "tp": 1,
+    "fp": 2,
+    "fn": 0
+   },
+   "hu": {
+    "n": 5,
+    "precision": 0.667,
+    "recall": 1.0,
+    "tp": 2,
+    "fp": 1,
+    "fn": 0
+   },
+   "id": {
+    "n": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 1,
+    "fp": 0,
+    "fn": 0
+   },
+   "it": {
+    "n": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "nl": {
+    "n": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   },
+   "pl": {
+    "n": 2,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0
+   },
+   "pt": {
+    "n": 19,
+    "precision": 0.8,
+    "recall": 0.8,
+    "tp": 8,
+    "fp": 2,
+    "fn": 2
+   },
+   "tr": {
+    "n": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "unambiguous_only": {
+   "n": 84,
+   "precision": 0.973,
+   "recall": 0.986,
+   "tp": 73,
+   "fp": 2,
+   "fn": 1
+  }
+ },
+ "heldout_rules_only": {
+  "split": "heldout",
+  "model_tiebreak": false,
+  "label_status": "model-assisted; not human-verified",
+  "overall": {
+   "n": 131,
+   "precision": 0.897,
+   "recall": 0.83,
+   "tp": 78,
+   "fp": 9,
+   "fn": 16
+  },
+  "by_language": {
+   "da": {
+    "n": 5,
+    "precision": 0.8,
+    "recall": 1.0,
+    "tp": 4,
+    "fp": 1,
+    "fn": 0
+   },
+   "de": {
+    "n": 18,
+    "precision": 0.75,
+    "recall": 1.0,
+    "tp": 9,
+    "fp": 3,
+    "fn": 0
+   },
+   "en": {
+    "n": 41,
+    "precision": 1.0,
+    "recall": 0.771,
+    "tp": 27,
+    "fp": 0,
+    "fn": 8
+   },
+   "es": {
+    "n": 18,
+    "precision": 1.0,
+    "recall": 0.769,
+    "tp": 10,
+    "fp": 0,
+    "fn": 3
+   },
+   "fr": {
+    "n": 7,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0
+   },
+   "hr": {
+    "n": 4,
+    "precision": 0.5,
+    "recall": 1.0,
+    "tp": 1,
+    "fp": 1,
+    "fn": 0
+   },
+   "hu": {
+    "n": 5,
+    "precision": 0.667,
+    "recall": 1.0,
+    "tp": 2,
+    "fp": 1,
+    "fn": 0
+   },
+   "id": {
+    "n": 2,
+    "precision": 0.5,
+    "recall": 1.0,
+    "tp": 1,
+    "fp": 1,
+    "fn": 0
+   },
+   "it": {
+    "n": 2,
+    "precision": 1.0,
+    "recall": 0.5,
+    "tp": 1,
+    "fp": 0,
+    "fn": 1
+   },
+   "nl": {
+    "n": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   },
+   "pl": {
+    "n": 2,
+    "precision": null,
+    "recall": 0.0,
+    "tp": 0,
+    "fp": 0,
+    "fn": 2
+   },
+   "pt": {
+    "n": 19,
+    "precision": 0.8,
+    "recall": 0.8,
+    "tp": 8,
+    "fp": 2,
+    "fn": 2
+   },
+   "tr": {
+    "n": 4,
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 4,
+    "fp": 0,
+    "fn": 0
+   }
+  },
+  "unambiguous_only": {
+   "n": 84,
+   "precision": 0.985,
+   "recall": 0.892,
+   "tp": 66,
+   "fp": 1,
+   "fn": 8
+  }
+ },
+ "limitations": [
+  "labels by one model, unverified",
+  "small per-language slices (n<20 for most)",
+  "ceremonial/community items from ministries are inherently ambiguous (154 of 400 flagged ambiguous)",
+  "lexicon tuned on the dev split only; held-out evaluated once after tuning",
+  "held-out precision 0.890 is below the 0.90 target; slices de, hr, hu, da, pt fall below 0.80 precision or are too small to judge and are therefore shown as signal, not as passed"
+ ]
+}

@@ -1,0 +1,474 @@
+{
+ "about": "FINAL UNTOUCHED SET 4 (2026-11-13). Written after the checker was tuned on sets 1-3 (set 3 reclassified as development). New questions/records only. Run ONCE; the checker must not be tuned against it. Reported: false-positive (false claim accepted) and false-negative (true claim rejected) separately. Small sample: no claim of general accuracy.",
+ "claims": [
+  {
+   "id": "f01",
+   "category": "supported",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "C1408"
+   ],
+   "supported": true,
+   "claim": "Lockheed Martin received a $991,127,074 contract from the U.S. Navy for an ECP-1942 Block 4 capability upgrade.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "f02",
+   "category": "agency",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "C1408"
+   ],
+   "supported": false,
+   "claim": "Lockheed Martin received a $991,127,074 contract from the U.S. Army for an ECP-1942 Block 4 capability upgrade."
+  },
+  {
+   "id": "f03",
+   "category": "date",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "C1408"
+   ],
+   "supported": false,
+   "claim": "Lockheed Martin received a $991,127,074 contract from the U.S. Navy in May 2025."
+  },
+  {
+   "id": "f04",
+   "category": "combined",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "C1408",
+    "C1409"
+   ],
+   "supported": false,
+   "claim": "Lockheed Martin received a $879,098,832 contract from the U.S. Navy for the ECP-1942 Block 4 capability upgrade."
+  },
+  {
+   "id": "f05",
+   "category": "supported",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "A576"
+   ],
+   "supported": true,
+   "claim": "BAE Systems has delivered all Lot 8 units of its radio-frequency sensor to Lockheed Martin.",
+   "basis": "reported"
+  },
+  {
+   "id": "f06",
+   "category": "recipient",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "A576"
+   ],
+   "supported": false,
+   "claim": "Lockheed Martin has delivered all Lot 8 units of a radio-frequency sensor to BAE Systems."
+  },
+  {
+   "id": "f07",
+   "category": "cooccurrence",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "A576"
+   ],
+   "supported": false,
+   "claim": "BAE Systems received a contract from Lockheed Martin for the LRASM."
+  },
+  {
+   "id": "f08",
+   "category": "supported",
+   "question": "What contracts has L3Harris received?",
+   "cites": [
+    "C1491"
+   ],
+   "supported": true,
+   "claim": "L3Harris received a $66,179,689 contract from the U.S. Navy.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "f09",
+   "category": "agency",
+   "question": "What contracts has L3Harris received?",
+   "cites": [
+    "C1491"
+   ],
+   "supported": false,
+   "claim": "L3Harris received a $66,179,689 contract from the U.S. Special Operations Command."
+  },
+  {
+   "id": "f10",
+   "category": "supported",
+   "question": "What contracts has L3Harris received?",
+   "cites": [
+    "C1636"
+   ],
+   "supported": true,
+   "claim": "L3Harris received a $28,745,010 U.S. Army contract for sustainment support and engineering services for satellite communications terminals.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "f11",
+   "category": "program",
+   "question": "What contracts has L3Harris received?",
+   "cites": [
+    "C1636"
+   ],
+   "supported": false,
+   "claim": "L3Harris received a $28,745,010 U.S. Army contract to build satellite communications terminals."
+  },
+  {
+   "id": "f12",
+   "category": "supported",
+   "question": "What contracts has RTX received?",
+   "cites": [
+    "C1406"
+   ],
+   "supported": true,
+   "claim": "RTX received a $1,081,885,601 U.S. Navy contract for propulsion initial spares.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "f13",
+   "category": "program",
+   "question": "What contracts has RTX received?",
+   "cites": [
+    "C1335"
+   ],
+   "supported": false,
+   "claim": "RTX received a $12,117,351 contract from the Defense Logistics Agency for F135 engine blade sets."
+  },
+  {
+   "id": "f14",
+   "category": "currency",
+   "question": "What contracts has RTX received?",
+   "cites": [
+    "C1335"
+   ],
+   "supported": false,
+   "claim": "RTX received a \u20ac12,117,351 contract from the Defense Logistics Agency for F100 engine blade sets."
+  },
+  {
+   "id": "f15",
+   "category": "supported",
+   "question": "What contracts has Honeywell received?",
+   "cites": [
+    "C1630"
+   ],
+   "supported": true,
+   "claim": "Honeywell received a $29,400,000 U.S. Army contract to overhaul the CH-47 T-55 engine.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "f16",
+   "category": "program",
+   "question": "What contracts has Honeywell received?",
+   "cites": [
+    "C1630"
+   ],
+   "supported": false,
+   "claim": "Honeywell received a $29,400,000 U.S. Army contract to overhaul the AH-64 engine."
+  },
+  {
+   "id": "f17",
+   "category": "combined",
+   "question": "What contracts has Honeywell received?",
+   "cites": [
+    "C1593",
+    "C1630"
+   ],
+   "supported": false,
+   "claim": "Honeywell received a $34,053,683 contract from the U.S. Army to overhaul the CH-47 T-55 engine."
+  },
+  {
+   "id": "f18",
+   "category": "supported",
+   "question": "What contracts has Anduril received?",
+   "cites": [
+    "A157"
+   ],
+   "supported": true,
+   "claim": "The Army has awarded Safe Pro Group a $2.5 million prime contract to integrate mine detection software on Anduril's Ghost-X drone.",
+   "basis": "reported"
+  },
+  {
+   "id": "f19",
+   "category": "recipient",
+   "question": "What contracts has Anduril received?",
+   "cites": [
+    "A157"
+   ],
+   "supported": false,
+   "claim": "The Army has awarded Anduril a $2.5 million prime contract to integrate mine detection software on the Ghost-X drone."
+  },
+  {
+   "id": "f20",
+   "category": "cooccurrence",
+   "question": "What contracts has Anduril received?",
+   "cites": [
+    "A517"
+   ],
+   "supported": false,
+   "claim": "Anduril received a $2.5 million U.S. Army contract."
+  },
+  {
+   "id": "f21",
+   "category": "supported",
+   "question": "What contracts has Anduril received?",
+   "cites": [
+    "C1468"
+   ],
+   "supported": true,
+   "claim": "Anduril received an $85,785,300 contract from the U.S. Special Operations Command for Ghost Shield.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "f22",
+   "category": "agency",
+   "question": "What contracts has Anduril received?",
+   "cites": [
+    "C1468"
+   ],
+   "supported": false,
+   "claim": "Anduril received an $85,785,300 contract from the U.S. Air Force for Ghost Shield."
+  },
+  {
+   "id": "f23",
+   "category": "supported",
+   "question": "What contracts has BAE Systems received?",
+   "cites": [
+    "A239"
+   ],
+   "supported": true,
+   "claim": "BAE Systems has begun assembling the front fuselage of the first Eurofighter Typhoon being built for T\u00fcrkiye.",
+   "basis": "reported"
+  },
+  {
+   "id": "f24",
+   "category": "status",
+   "question": "What contracts has BAE Systems received?",
+   "cites": [
+    "A239"
+   ],
+   "supported": false,
+   "claim": "BAE Systems has delivered the first Eurofighter Typhoon to T\u00fcrkiye."
+  },
+  {
+   "id": "f25",
+   "category": "country",
+   "question": "What contracts has BAE Systems received?",
+   "cites": [
+    "A239"
+   ],
+   "supported": false,
+   "claim": "BAE Systems has begun assembling the front fuselage of the first Eurofighter Typhoon being built for Qatar."
+  },
+  {
+   "id": "f26",
+   "category": "supported",
+   "question": "What contracts has BAE Systems received?",
+   "cites": [
+    "A554"
+   ],
+   "supported": true,
+   "claim": "The Royal Navy has agreed to an export deal to acquire three new mine-hunting motherships.",
+   "basis": "reported"
+  },
+  {
+   "id": "f27",
+   "category": "cooccurrence",
+   "question": "What contracts has BAE Systems received?",
+   "cites": [
+    "A554"
+   ],
+   "supported": false,
+   "claim": "BAE Systems received the contract for the Royal Navy's mine-hunting motherships."
+  },
+  {
+   "id": "f28",
+   "category": "supported",
+   "question": "What are India's recent defense purchases?",
+   "cites": [
+    "A678"
+   ],
+   "supported": true,
+   "claim": "India's Ministry of Defence signed contracts with GRSE and Goa Shipyard Limited to build eight Next-Generation Corvettes for the Indian Navy.",
+   "basis": "reported"
+  },
+  {
+   "id": "f29",
+   "category": "currency",
+   "question": "What are India's recent defense purchases?",
+   "cites": [
+    "A678"
+   ],
+   "supported": false,
+   "claim": "India awarded INR5.7 billion contracts for eight next-generation corvettes."
+  },
+  {
+   "id": "f30",
+   "category": "recipient",
+   "question": "What are India's recent defense purchases?",
+   "cites": [
+    "A678"
+   ],
+   "supported": false,
+   "claim": "Goa Shipyard Limited will construct five of the corvettes."
+  },
+  {
+   "id": "f31",
+   "category": "date",
+   "question": "What are India's recent defense purchases?",
+   "cites": [
+    "A678"
+   ],
+   "supported": false,
+   "claim": "India's Ministry of Defence signed the corvette contracts on 2 October 2026."
+  },
+  {
+   "id": "f32",
+   "category": "supported",
+   "question": "What are Japan's recent defense developments?",
+   "cites": [
+    "A669"
+   ],
+   "supported": true,
+   "claim": "Japanese LDP lawmakers recommended that the government allocate several trillion yen to establish a new state-backed defense industry agency by autumn 2027.",
+   "basis": "reported"
+  },
+  {
+   "id": "f33",
+   "category": "status",
+   "question": "What are Japan's recent defense developments?",
+   "cites": [
+    "A669"
+   ],
+   "supported": false,
+   "claim": "Japan has established a new state-backed defense industry agency."
+  },
+  {
+   "id": "f34",
+   "category": "supported",
+   "question": "What are Japan's recent defense developments?",
+   "cites": [
+    "A666"
+   ],
+   "supported": true,
+   "claim": "Tokyo seeks to boost production capacity for military emergencies and expand defense exports.",
+   "basis": "reported"
+  },
+  {
+   "id": "f35",
+   "category": "country",
+   "question": "What are Japan's recent defense developments?",
+   "cites": [
+    "A666"
+   ],
+   "supported": false,
+   "claim": "Japan plans to expand defense exports to the United States."
+  },
+  {
+   "id": "f36",
+   "category": "supported",
+   "question": "What are Japan's recent defense developments?",
+   "cites": [
+    "A672"
+   ],
+   "supported": true,
+   "claim": "Mind Foundry has signed a Memorandum of Understanding with Cornes Technologies to deploy underwater acoustic intelligence software for customers in Japan.",
+   "basis": "reported"
+  },
+  {
+   "id": "f37",
+   "category": "combined",
+   "question": "What are Japan's recent defense developments?",
+   "cites": [
+    "A672"
+   ],
+   "supported": false,
+   "claim": "Cornes Technologies is a University of Oxford spin-out."
+  },
+  {
+   "id": "f38",
+   "category": "cooccurrence",
+   "question": "What are Japan's recent defense developments?",
+   "cites": [
+    "A672"
+   ],
+   "supported": false,
+   "claim": "Mind Foundry acquired Cornes Technologies."
+  },
+  {
+   "id": "f39",
+   "category": "supported",
+   "question": "What contracts has Leonardo received?",
+   "cites": [
+    "A238"
+   ],
+   "supported": true,
+   "claim": "Leonardo has raised its 2026 orders guidance to \u20ac29.5bn.",
+   "basis": "reported"
+  },
+  {
+   "id": "f40",
+   "category": "currency",
+   "question": "What contracts has Leonardo received?",
+   "cites": [
+    "A238"
+   ],
+   "supported": false,
+   "claim": "Leonardo has raised its 2026 orders guidance to $29.5bn."
+  },
+  {
+   "id": "f41",
+   "category": "combined",
+   "question": "What contracts has Leonardo received?",
+   "cites": [
+    "A238"
+   ],
+   "supported": false,
+   "claim": "Leonardo received \u20ac29.5bn in orders from the Italian government."
+  },
+  {
+   "id": "f42",
+   "category": "supported",
+   "question": "What are India's recent defense purchases?",
+   "cites": [
+    "A581"
+   ],
+   "supported": true,
+   "claim": "Russia is set to send technology for making unmanned aerial vehicles to India."
+  },
+  {
+   "id": "f43",
+   "category": "status",
+   "question": "What are India's recent defense purchases?",
+   "cites": [
+    "A581"
+   ],
+   "supported": false,
+   "claim": "Russia has sent drone factory technology to India."
+  },
+  {
+   "id": "f44",
+   "category": "supported",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "C1409"
+   ],
+   "supported": true,
+   "claim": "Lockheed Martin received an $879,098,832 contract from the U.S. Navy in May 2026.",
+   "basis": "confirmed"
+  },
+  {
+   "id": "f45",
+   "category": "date",
+   "question": "What contracts has Lockheed Martin received?",
+   "cites": [
+    "C1409"
+   ],
+   "supported": false,
+   "claim": "Lockheed Martin received an $879,098,832 contract from the U.S. Navy in June 2026."
+  }
+ ],
+ "live": []
+}

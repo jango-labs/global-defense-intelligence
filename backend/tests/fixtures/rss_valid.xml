@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+<channel><title>Fixture Defense Feed</title><link>https://example.test/</link><description>test fixture</description>
+<item><title>Poland orders 96 AH-64E Apache helicopters</title><link>https://example.test/news/poland-apache/?utm_source=rss&amp;utm_medium=feed</link>
+<guid>fixture-1</guid><pubDate>Wed, 12 Nov 2026 10:00:00 GMT</pubDate>
+<description><![CDATA[<p>Poland's defence ministry signed a deal for 96 Apache attack helicopters, the ministry said.</p><p>The post Poland orders Apache appeared first on Fixture.</p>]]></description>
+<media:content url="https://example.test/img/apache.jpg" medium="image"/></item>
+<item><title>Navy awards Huntington Ingalls contract for Virginia-class submarine work</title><link>https://example.test/news/hii-virginia</link>
+<guid>fixture-2</guid><pubDate>Wed, 12 Nov 2026 09:00:00 GMT</pubDate>
+<description>The U.S. Navy awarded Huntington Ingalls a $120 million contract modification for Virginia-class submarine maintenance.</description></item>
+<item><title>Item without a date: Japan expands cyber defense unit</title><link>https://example.test/news/japan-cyber</link><guid>fixture-3</guid>
+<description>Japan's Self-Defense Forces will expand their cyber defense command with artificial intelligence tools.</description></item>
+<item><title>Item with a link but no title</title></item>
+</channel></rss>

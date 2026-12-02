@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Fixture Atom</title><id>urn:fixture</id><updated>2026-11-12T08:00:00Z</updated>
+<entry><title>UK Ministry of Defence publishes space strategy update</title><link href="https://example.test/gov/space-strategy"/><id>urn:fixture:1</id>
+<updated>2026-11-12T08:00:00Z</updated><summary>The UK set out plans for military satellites and space domain awareness.</summary></entry>
+</feed>
