@@ -15,10 +15,10 @@ jobs:
         options: --health-cmd "pg_isready -U gdi" --health-interval 5s --health-timeout 5s --health-retries 20
     env:
       GDI_TEST_DATABASE_URL: postgresql+psycopg://gdi:ci-only-not-secret@127.0.0.1:5432/gdi_test
-      GDI_STATE_DIR: ${{ runner.temp }}/gdi-state
     defaults: { run: { working-directory: backend } }
     steps:
       - uses: actions/checkout@v4
+      - run: echo "GDI_STATE_DIR=$RUNNER_TEMP/gdi-state" >> "$GITHUB_ENV"
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --frozen --python 3.12
       - run: PGPASSWORD=ci-only-not-secret psql -h 127.0.0.1 -U gdi -d gdi_test -c "alter database gdi_test set timezone='UTC'"
