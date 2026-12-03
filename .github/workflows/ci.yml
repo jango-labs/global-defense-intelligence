@@ -19,7 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: echo "GDI_STATE_DIR=$RUNNER_TEMP/gdi-state" >> "$GITHUB_ENV"
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v7
       - run: uv sync --frozen --python 3.12
       - run: PGPASSWORD=ci-only-not-secret psql -h 127.0.0.1 -U gdi -d gdi_test -c "alter database gdi_test set timezone='UTC'"
       - run: GDI_DATABASE_URL=$GDI_TEST_DATABASE_URL .venv/bin/alembic upgrade head
