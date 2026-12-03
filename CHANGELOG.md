@@ -2,7 +2,7 @@
 
 All notable changes to the public edition are recorded here. Versioning follows [Semantic Versioning](https://semver.org/).
 
-## [0.9.0] — Beta (first public edition, unreleased)
+## [0.9.0] — Beta (first public edition)
 
 Initial public release of the code developed through phases 1–5C-2 (see the phase reports in `docs/`).
 
