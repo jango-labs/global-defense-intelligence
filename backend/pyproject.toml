@@ -1,6 +1,6 @@
 [project]
 name = "gdi"
-version = "0.1.0"
+version = "1.0.0rc1"
 description = "Global Defense Intelligence: ingestion, classification, briefing and read API"
 requires-python = ">=3.12,<3.13"
 dependencies = [

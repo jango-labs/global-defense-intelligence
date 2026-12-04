@@ -2,13 +2,26 @@
 
 **Public defense and security reporting, organised by country and domain on an interactive 3D globe — with a daily briefing and research answers in which every statement is cited and checked against its source.**
 
-![Status: Beta](https://img.shields.io/badge/status-beta-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Backend tests: 262 passing](https://img.shields.io/badge/backend%20tests-262%20passing-brightgreen)
+![operational: in active use](https://img.shields.io/badge/operational-in%20active%20use-2f6f9f) ![public release: 1.0.0-rc.1 community edition](https://img.shields.io/badge/public%20release-1.0.0--rc.1%20community%20edition-1f6feb) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Backend tests: 262 passing](https://img.shields.io/badge/backend%20tests-262%20passing-brightgreen)
 
 ![GDI — daily briefing over the 3D globe](docs/screenshots/final/desktop-briefing.png)
 
 > Screenshots show headlines from publishers' public feeds as captured during development. This repository contains **no stored news content**: every installation fetches feeds itself and keeps them locally.
 
 ---
+
+## Maturity
+
+| Aspect | Assessment |
+|---|---|
+| **Operational maturity** | **Operational, in active use.** The API, ingestion worker and dedicated PostgreSQL run continuously on the author's Mac (uninterrupted since 2026-11-17 at assessment), collecting public feeds daily. |
+| **Public edition** | **Community Edition.** Code only: no collected news content is included; every installation fetches feeds itself. |
+| **Public release** | **1.0.0-rc.1, release candidate.** |
+| **Supported platforms** | macOS 26 on Apple silicon (operational platform). Linux: the full backend suite runs in CI against PostgreSQL 17; the service installer uses launchd (macOS). Windows: not supported. |
+| **Validation** | 2026-12-04: fresh clone on macOS: backend dependencies install, web tests and build. Linux CI on every pull request: database migrations and 262/262 backend tests on a fresh PostgreSQL 17. |
+| **Before a stable 1.0.0** | A public, synthetic evaluation set for Ask GDI (the current answer-quality evaluation uses a private snapshot of collected content), and a clean-account install of the services. |
+
+Operational maturity describes the author's own installation; public release maturity describes this repository.
 
 ## Executive overview
 
