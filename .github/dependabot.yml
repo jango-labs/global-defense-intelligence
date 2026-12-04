@@ -1,4 +1,6 @@
 version: 2
+# Minor and patch updates arrive as one grouped pull request per ecosystem and directory;
+# GitHub Actions updates arrive as one grouped pull request. Every update must pass the required checks.
 updates:
   - package-ecosystem: npm
     directory: "/web"
@@ -6,10 +8,21 @@ updates:
     open-pull-requests-limit: 5
     ignore:
       - { dependency-name: "*", update-types: ["version-update:semver-major"] }   # majors are reviewed by hand
+    groups:
+      npm-web-minor-and-patch:
+        update-types: [minor, patch]
   - package-ecosystem: uv
     directory: "/backend"
     schedule: { interval: weekly }
     open-pull-requests-limit: 5
     ignore:
-      - { dependency-name: "*", update-types: ["version-update:semver-major"] }
-  - { package-ecosystem: github-actions, directory: "/", schedule: { interval: weekly } }
+      - { dependency-name: "*", update-types: ["version-update:semver-major"] }   # majors are reviewed by hand
+    groups:
+      uv-backend-minor-and-patch:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule: { interval: weekly }
+    groups:
+      github-actions:
+        patterns: ["*"]
