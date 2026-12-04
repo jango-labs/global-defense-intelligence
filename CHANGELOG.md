@@ -2,6 +2,14 @@
 
 All notable changes to the public edition are recorded here. Versioning follows [Semantic Versioning](https://semver.org/).
 
+## [1.0.0-rc.1] — Release candidate (community edition)
+
+- Maturity reassessed: GDI is in active operational use; the public community edition is a release candidate.
+- CI: `GDI_STATE_DIR` set in a step (runner context); grouped dependency updates.
+- Declared package versions aligned with the release version.
+- Repository rulesets protect `main` and release tags.
+- Clean-install validation from a fresh clone on macOS plus full backend suite on Linux CI (see README → Maturity).
+
 ## [0.9.0] — Beta (first public edition)
 
 Initial public release of the code developed through phases 1–5C-2 (see the phase reports in `docs/`).

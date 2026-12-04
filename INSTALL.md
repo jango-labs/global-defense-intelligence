@@ -66,3 +66,8 @@ cd ../web && npm test && npx tsc --noEmit
 
 - Keep the API on loopback. It has no user accounts; do not expose it to the internet.
 - Never commit `gdi.env`. Setting `GDI_ANTHROPIC_API_KEY` incurs Anthropic API charges (Ask GDI is capped per day).
+
+## Validated installation
+
+- **Platforms:** macOS 26 on Apple silicon (operational platform). Linux: the full backend suite runs in CI against PostgreSQL 17; the service installer uses launchd (macOS). Windows: not supported.
+- **Last validated:** 2026-12-04: fresh clone on macOS: backend dependencies install, web tests and build. Linux CI on every pull request: database migrations and 262/262 backend tests on a fresh PostgreSQL 17.
